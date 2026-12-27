@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Breakthroughs come from bridging distant fields -- but most bridges fail</title>
-<meta name="description" content="Inventions and papers that bridge cognitively distant fields are over-represented among breakthroughs, but the average distant bridge underperforms and most fail outright -- distance buys the tail, not the mean -- so cross-field bridging is a low-hit-rate, fat-tailed bet that funding and evaluation systems, which judge on the average and the short run, systematically under-reward.">
+<title>Breakthroughs favor bridges to distant fields, if one end stays on familiar ground</title>
+<meta name="description" content="Papers and patents that add something distant to a familiar base are the likeliest to become top-cited, while work that gives up the familiar base does about average or worse. More distance is not better: past some point it goes with fewer hits as well, so the picture of distance as a lottery ticket (lower average, bigger jackpots) is only half supported. Interdisciplinary work also wins fewer grants and is cited later, but none of the studies shows whether that is bias or judgment.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -16,323 +16,349 @@
 <main>
 <article class="post"><a class="back" href="../index.html">&larr; all notes</a>
 <p class="meta"><time>2026-06-07</time> &middot; 14 min read &middot; <span class="tag">economics of innovation</span> <span class="tag">science of science</span></p>
-<aside class="status unchecked"><p><strong>Not yet checked against the full papers.</strong> This note was written from abstracts and web sources. Treat its numbers, and its wording of what each paper shows, with extra care.</p></aside>
-<p>Here are two pieces of conventional wisdom about where great ideas come from. You
-have heard both, and both have real evidence behind them.</p>
+<aside class="status checked"><p><strong>Checked</strong> on 27 December 2026 against the full text of 16 of the 18 papers it cites. What it says about the other 2 rests on abstracts or secondary sources. <strong>What changed:</strong> The title used to say that most bridges fail, but the papers cited here do not count failures, and where a comparison is possible ordinary patents miss more often than unusual ones. The idea that distance is a lottery ticket is now presented as only half supported, and each hump and penalty is tied to the setting it was measured in.</p></aside>
+<p>Here are two pieces of conventional wisdom about where great ideas come from.</p>
 <p>The first: <strong>the biggest breakthroughs happen at the borders between fields.</strong>
-Combine two areas nobody thought to combine -- microbiology and information theory,
-finance and statistical physics, linguistics and computer science -- and you get the
-discoveries that redraw the map. Funding agencies believe this. Deans believe this.
-The word &quot;interdisciplinary&quot; appears in roughly every university strategic plan
-written this century, always as a virtue.</p>
+Combine two areas nobody thought to combine, linguistics and computer science say,
+and you get the discoveries that redraw the map. Funding agencies believe this.
+Deans believe this.</p>
 <p>The second: <strong>interdisciplinary work gets punished.</strong> It is harder to fund, harder
-to publish, slower to be cited, and riskier for a career. Anyone who has tried to
-place a paper that sits between two literatures -- or watched a cross-field grant
-proposal die in a panel where no single reviewer felt it was theirs -- knows the
-feeling in their stomach.</p>
-<p>Both of these are true. That is the puzzle this post is about, and the resolution
-turns out to be a single fact about <em>distributions</em>. Bridging distant fields really
-is over-represented among the genuine breakthroughs. It is also, on average, a bad
-bet that fails most of the time. Distance doesn&#39;t raise your expected payoff; it
-buys you a lottery ticket with a fatter jackpot and a much bigger pile of losing
-stubs. The celebration and the punishment are both rational responses to the <em>same</em>
-lopsided distribution -- the enthusiasts are staring at the jackpot, the gatekeepers
-at the losing stubs.</p>
-<p>And here&#39;s the part with teeth: because our machinery for funding and judging
-research runs on <em>averages</em> and <em>short horizons</em>, it systematically under-rewards
-exactly the bets whose entire value lives in a rare, slow-arriving tail. That&#39;s the
-claim. Let me build it.</p>
+to publish and slower to be cited. Anyone who has watched a cross-field proposal die
+in a panel where no single reviewer felt it was theirs knows the feeling.</p>
+<p>There is a tempting way to make both true: call distance a lottery ticket. Reaching
+into a faraway field lowers your average result and raises your chance of a jackpot.
+The enthusiasts look at the jackpots, the gatekeepers look at the losing tickets, and
+everybody is right.</p>
+<p>When I go through the studies, about half of that story holds up. A distant reach does
+go with more top hits, as long as the rest of the work stands on familiar ground. But
+beyond some point more distance goes with <em>fewer</em> hits, and that is not how a lottery
+ticket behaves. So the claim of this post is narrower than the slogan: <strong>the best odds
+go to work that adds something distant to a familiar base, and more distance than that
+does not buy better odds.</strong> Nearly all the evidence is correlational, so read it as a
+description of what successful work looks like, not as a recipe.</p>
 <p>(A companion post, <a href="novelty-high-variance-bet.html">Novelty is a high-variance bet — at least in patents</a>,
-makes the variance argument for novelty in general. This one is its sharper, nastier
-cousin: it&#39;s specifically about <em>distance</em> between fields, about why most distant
-bridges collapse, and about the funding and evaluation system that the distance
-penalty runs through.)</p>
-<h2>The breakthroughs really are at the borders</h2>
-<p>Start with the optimists, because they&#39;re right. The cleanest evidence comes from
-<a href="https://doi.org/10.1126/science.1240474">Uzzi, Mukherjee, Stringer &amp; Jones (2013)</a>,
-who analyzed <strong>17.9 million papers</strong> in <em>Science</em>. For each paper they looked at the
-pairs of prior journals it cited and asked, relative to chance, how <em>typical</em> or
-<em>atypical</em> each pairing was -- a clean way to measure whether a paper yokes together
-bodies of work that rarely appear side by side. Then they asked which papers became
-&quot;hits&quot; (top 5% of citations).</p>
-<p>The winners were not the wild ones. The highest hit rate -- <strong>9.11 per 100, nearly
-double the 5-per-100 baseline</strong> -- went to papers that were <em>mostly</em> conventional but
-carried <strong>a tail of atypical, distant combinations</strong>. Papers that were high on only
-one dimension (very conventional <em>or</em> very atypical, but not both) did about half as
-well. The pattern held whether you defined a hit as the top 1%, 5%, or 10%, and it
-held in every decade from 1950 to 2000. The reach into a distant field is real and it
-matters -- but it pays off when it&#39;s anchored to a solid conventional base, not when
-it&#39;s reaching with both hands.</p>
-<p>The same shape shows up in technology. <a href="https://doi.org/10.1287/orsc.2019.1328">Kneeland, Schilling &amp; Aharonson
-(2020)</a> went hunting for &quot;outlier&quot; patents --
-the genuine far-from-everything inventions -- and found they emerge through a
-distinctive set of processes: long search paths, reasoning from science, and
-<strong>distant recombination</strong>. The tail of the patent distribution is disproportionately
-built from reaches across technological distance. And
-<a href="https://doi.org/10.1016/j.respol.2023.104810">Esposito (2023)</a>, mapping a century of
-US breakthrough inventions, finds they cluster in the metros with the highest local
-<em>knowledge variety</em> and, increasingly, depend on long-distance collaboration. Where
-many different kinds of knowledge can collide, breakthroughs are more common.</p>
-<p>So the enthusiasts have their evidence: when you look in the breakthrough tail, you
-find an unusual concentration of bridges between distant fields. I read this part as
-<strong>well supported</strong> -- big samples, clean measures, convergent across science and
-patents.</p>
-<h2>But the typical bridge is a bad bet</h2>
-<p>Now the part the enthusiasts skip. Being <em>over-represented in the tail</em> is not the
-same as being <em>good on average</em>. A distribution can throw more jackpots and still
-have a lower mean, if it also throws far more zeros. And that is what the distance
-literature finds, again and again, in a shape so consistent it deserves a name: the
-<strong>inverted-U of distance</strong>.</p>
-<p>The canonical statement is <a href="https://doi.org/10.1016/j.respol.2007.04.003">Nooteboom, Van Haverbeke, Duysters, Gilsing &amp; van den
-Oord (2007)</a>, one of the most-cited
-papers in this corner of the field. Studying firms in technology alliances, they find
-that <em>cognitive distance</em> -- how different two partners&#39; knowledge is -- has an
-<strong>inverted-U relationship with innovation performance</strong>. Too little distance and
-there&#39;s nothing new to learn; too much and the partners simply can&#39;t understand each
-other well enough to combine anything. Somewhere in the middle is a peak. The far end
-of the distance axis is not where the magic is; it&#39;s where the failures are.</p>
-<p>This is not one paper&#39;s quirk. The same inverted-U turns up:</p>
+asks what new combinations do to the spread of outcomes. This one is about distance:
+how far apart the combined pieces are.)</p>
+<h2>One foot at home</h2>
+<p>Start with the optimists&#39; best exhibit. <a href="https://doi.org/10.1126/science.1240474">Uzzi, Mukherjee, Stringer &amp; Jones
+(2013)</a> took 17.9 million research papers and
+looked at which journals each paper cites side by side. They compared every pair of
+journals with what a random reshuffling of citations would produce. A pair seen more
+often than chance is conventional; one seen less often is atypical. Each paper gets two
+labels: whether its <em>typical</em> pairing is more or less conventional than the median
+paper&#39;s, and whether its <em>most unusual</em> pairings are atypical. Here is how often each
+type of paper from 1990 to 2000 ended up in the top 5% by citations:</p>
+<table>
+<thead>
+<tr>
+<th>The paper&#39;s core</th>
+<th>Atypical tail?</th>
+<th>Share of papers</th>
+<th>Hits per hundred papers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Conventional</td>
+<td>yes</td>
+<td>6.7%</td>
+<td>9.11</td>
+</tr>
+<tr>
+<td>Conventional</td>
+<td>no</td>
+<td>44%</td>
+<td>5.82</td>
+</tr>
+<tr>
+<td>Unconventional</td>
+<td>yes</td>
+<td>26%</td>
+<td>5.33</td>
+</tr>
+<tr>
+<td>Unconventional</td>
+<td>no</td>
+<td>23%</td>
+<td>2.05</td>
+</tr>
+</tbody></table>
+<p>The winners are mostly conventional papers with one unusual reach, at nearly twice the
+overall rate of 5 per 100. Two things in this table are easy to miss.</p>
+<p>First, the reach and the footing matter separately. An atypical tail goes with about 3
+more hits per 100 whether or not the core is conventional, and losing the conventional
+core goes with almost 4 fewer whether or not there is a tail. Do both and you are back
+near the average.</p>
+<p>Second, the winning type is rare, so it supplies only about one hit in eight. Half of
+all hits are plain conventional papers, simply because there are so many of them.
+Breakthroughs <em>favor</em> the bridge. They don&#39;t mostly come from it.</p>
+<p>The authors report the same pattern for every decade from 1950 to 2000 and for hits
+defined as the top 1% or 10%. Still, the comparison is between papers that differ in many
+other ways, and an atypical pair of journals isn&#39;t quite a pair of distant fields: only
+40.1% of the journal pairs that crossed disciplines in the 1990s counted as atypical.</p>
+<p>Patents give a similar answer with a more direct measure of distance. <a href="https://doi.org/10.1016/j.respol.2016.02.008">Keijl, Gilsing,
+Knoben &amp; Duysters (2016)</a> sort 81,838 US
+biopharmaceutical patents from 1976 to 1997 by where the earlier patents they cite come
+from: biopharmaceuticals itself, the neighboring fields of chemicals and drugs, or anywhere
+further away. They then compare how often later patents cite them. Patents that draw on
+all three sources do best, and patents that mix near and distant come next. Building only
+on near knowledge has twice the impact of building only on distant knowledge. The
+three-way mix also comes out ahead when the outcome is landing in the top 1, 2 or 5%.</p>
+<p>Familiar ground may sometimes be enough by itself. <a href="https://doi.org/10.5465/amj.2014.0756">Jung &amp; Lee
+(2016)</a>, going by its abstract, finds that when US
+nanotechnology firms searched for original knowledge, local search did better than
+boundary-spanning search at producing high-impact breakthroughs.</p>
+<h2>Most bridges fail, and so does almost everything else</h2>
+<p>Don&#39;t most distant reaches flop? They do, but ask what they are being compared with. In
+the table above, 91 of every 100 papers of the best type never become hits. Of the plain
+conventional type, it is 94.</p>
+<p><a href="https://doi.org/10.1016/j.respol.2023.104810">Esposito (2023)</a> allows the same check for
+American patents over a whole century. The paper uses a similar chance benchmark and calls
+a patent novel if it joins at least one pair of technology subclasses that turn up
+together less often than chance would predict. Of all patents granted between 1900 and
+1999, 19.1% were novel with little influence on later patents, which the paper labels
+&quot;failed radical experiments&quot;, and 2.7% were novel and landed in the top tenth of their
+cohort. That sounds like a bad bet until you look at the ordinary patents: 72.4% were
+&quot;failed conservative experiments&quot; and 5.8% were influential. Put differently, about 12 in
+100 novel patents made it, against 7 in 100 ordinary ones.</p>
+<p>What neither study can tell you is how badly the misses miss. A published paper or a
+granted patent is already a survivor. The bridge that collapsed in the lab never enters
+the data.</p>
+<h2>The hump, and which side of it you are on</h2>
+<p>Studies that put distance on a scale often find an inverted U: outcomes improve with
+distance, peak, and then fall. The classic is <a href="https://doi.org/10.1016/j.respol.2007.04.003">Nooteboom, Van Haverbeke, Duysters, Gilsing
+&amp; van den Oord (2007)</a>. They follow 116 large
+chemical, car and drug companies from 1986 to 1997 and compare how many patents firms
+apply for when their alliance partners&#39; patent portfolios look more or less like their own.
+(I take their numbers from the 2006 working version.) The hump appears for patents in
+classes that are new to the firm. For patents in classes where the firm is already active
+there is no hump: more distance just goes with fewer patents. And since the outcome is a
+count of patents, the study says nothing about breakthroughs.</p>
+<p>A hump by itself tells you little. What matters is which side of the peak people stand on.
+Four studies let me check. Their scales differ, so compare each peak only with the average
+next to it.</p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Distance between</th>
+<th>Outcome</th>
+<th>Peak</th>
+<th>Average in the data</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nooteboom et al. (2007), 116 firms</td>
+<td>a firm and its alliance partners</td>
+<td>patents in classes new to the firm</td>
+<td>38.1 (of 100)</td>
+<td>41.8</td>
+</tr>
+<tr>
+<td>Yegros-Yegros et al. (2015), 62,408 papers</td>
+<td>the fields a paper cites</td>
+<td>average citations over five years</td>
+<td>0.29 (of 1)</td>
+<td>0.58</td>
+</tr>
+<tr>
+<td>Vestal &amp; Danneels (2022), 834 patents</td>
+<td>the places where the inventors work</td>
+<td>chance of a top-5% patent</td>
+<td>0.43 radians</td>
+<td>0.38 radians</td>
+</tr>
+<tr>
+<td>Keijl et al. (2016), 81,838 patents</td>
+<td>a patent and the patents it cites</td>
+<td>average citations over five years</td>
+<td>1.6 (of 3)</td>
+<td>1.2</td>
+</tr>
+</tbody></table>
+<p>(I calculated the peaks for Yegros-Yegros and Keijl from the coefficients they report. The
+four are not fully independent: Gilsing and Duysters are authors of both the first and the
+last.)</p>
+<p>In the first two rows the average observation is already past the peak. In the last two it
+hasn&#39;t reached it. The second row is the starkest. <a href="https://doi.org/10.1371/journal.pone.0135095">Yegros-Yegros, Rafols &amp; D&#39;Este
+(2015)</a> compare papers published in 2005 in
+cell biology, electrical engineering, food science and atomic physics. Their curve does
+have a rising part, but &quot;the large majority of the publications in our sample concentrate
+on the downward side&quot;. For almost everyone in that sample, citing more distant fields goes
+with fewer citations. The size is modest: one standard deviation more distance goes with a
+citation score about 2% lower.</p>
+<p>Sometimes the rising half rests on very little. <a href="https://doi.org/10.1002/smj.2615">Caner, Cohen &amp; Pil
+(2017)</a> follow 229 listed American drug firms over twenty
+years and compare each firm with itself, in years when its alliance partners were
+technologically closer or further away. Citations to the firm&#39;s patents peak at a distance
+of 0.7 on a scale to 1, yet only five percent of the observations lie below that peak.
+(About a third of the observations are set to the maximum because there were no patents to
+compare; the authors report consistent results without them.) And sometimes there is no hump.
+In Ke&#39;s biomedical papers, which I come to below, the chance of being cited by a patent just
+keeps falling as distance grows, other things equal.</p>
+<p>So <em>go for a moderate distance</em> is not one piece of advice. For the inventor teams in the
+third row it means reaching a little further than usual. For the scientists in the second
+it means staying closer to home.</p>
+<h2>Is distance a lottery ticket?</h2>
+<p>A lottery ticket has a lower average and a better top. To test that you need to see both in
+the same data. Four of the studies here allow it, and they disagree.</p>
 <ul>
-<li>in biopharmaceutical patents, where <a href="https://doi.org/10.1016/j.respol.2016.02.008">Keijl, Gilsing, Knoben &amp; Duysters
-(2016)</a> find an <em>intermediate</em> level
-of recombination -- a blend of local, adjacent, <em>and</em> distant knowledge -- carries
-the highest technological impact, beating both purely local and purely distant
-inventions;</li>
-<li>in firms solving complex problems, where <a href="https://doi.org/10.1002/smj.2615">Caner, Cohen &amp; Pil
-(2017)</a> find that very low <em>and</em> very high
-internal knowledge variety both produce weaker solutions than a moderate range;</li>
-<li>in R&amp;D alliances, where <a href="https://doi.org/10.1016/j.respol.2017.10.005">Subramanian, Bo &amp; Kah-Hin
-(2018)</a> find an inverted-U of
-technological distance on how much firms actually learn from each other;</li>
-<li>and in alliance partner novelty (<a href="https://doi.org/10.1016/j.respol.2020.104011">Kok, Faems &amp; de Faria,
-2020</a>) and green-tech diversification
-(<a href="https://doi.org/10.1016/j.respol.2021.104406">Ning &amp; Guo, 2022</a>), both
-inverted-U.</li>
+<li><strong>Fewer hits, bigger hits.</strong> <a href="https://doi.org/10.1007/s11192-023-04662-0">Ke (2023)</a>
+follows biomedical papers published from 1980 to 2002 into the patents that cite them.
+Between papers that cite equally many fields equally evenly, those that draw on more
+distant fields are less likely to be cited by any patent (about 9% lower odds for one
+standard deviation more distance). Among papers that are cited, the same step goes with
+hardly any more citing patents (0.73%), but with 14.9% more once each citing patent is
+weighted by its own impact. This comes close to the lottery.</li>
+<li><strong>Higher average, wider spread.</strong> <a href="https://doi.org/10.1177/0001839216665364">Leahey, Beckman &amp; Stanko
+(2017)</a> study 854 scientists at American
+university research centers and their 32,000 articles. Between papers by the same
+scientist, the more interdisciplinary ones are cited more, not less. They also scatter
+more: the standard deviation of citations is 30.4 among a scientist&#39;s more
+interdisciplinary papers and 24.2 among the rest. (These numbers come from the authors&#39;
+2015 draft.)</li>
+<li><strong>The same hump for both.</strong> In Keijl et al., average citations and the chance of a top
+patent rise and fall together.</li>
+<li><strong>A penalty only at the top.</strong> <a href="https://doi.org/10.1177/00018392211027512">Vestal &amp; Danneels
+(2022)</a> find a hump for breakthrough patents
+and none for average citations. The negative effect of distance, they write, &quot;holds only
+for the high end: breakthrough inventions&quot;. That is the lottery upside down.</li>
 </ul>
-<p>When a relationship shows up this reliably across patents, papers, alliances, and
-problem-solving -- with different data, different measures, different research teams --
-I take the <em>shape</em> as <strong>fairly well established</strong>, even though almost all of it is
-correlational (more on that caveat below).</p>
-<p>Here&#39;s the inverted-U in one picture. The x-axis is the distance between the fields
-you&#39;re bridging; the y-axis is your chance of a breakthrough:</p>
-<pre><code>  chance of
-  a breakthrough
-     |            . - .
-     |         .         .
-     |       .             .
-     |      .                .
-     |    .                     .
-     |  .                          .  .
-     |._______________________________ . _____
-       near        moderate          far
-       (nothing    (the sweet        (can&#39;t
-        new)        spot)             integrate)
-</code></pre>
-<p>And here&#39;s a toy version of what that means for a portfolio of bets, using Uzzi&#39;s
-own hit rates. Fund 100 safely-conventional projects and you expect about <strong>5</strong>
-top-tier hits, with very few outright failures -- a tidy, predictable pile. Fund 100
-projects that pair a conventional base with a distant reach and you expect about
-<strong>9</strong> hits -- but you also collect a much bigger heap of duds, because most attempts
-to span a real gap don&#39;t connect. Now fund 100 projects that reach for <em>maximum</em>
-distance with no conventional anchor, and you&#39;re back down around the baseline,
-<strong>~5</strong> or worse, with the most duds of all. The middle column is the only free-ish
-lunch; the far column is mostly losing stubs with a couple of jackpots mixed in.</p>
-<p>That last fact -- &quot;mostly losing stubs&quot; -- is the half of the story the borders-are-
-magic crowd leaves out. <a href="https://doi.org/10.5465/amj.2014.0756">Jung &amp; Lee (2016)</a>
-put it bluntly: when they look at firms searching genuinely original knowledge,
-<strong>local</strong> search <em>outperforms</em> boundary-spanning search at producing high-impact
-breakthroughs. Reaching across is not automatically better; done carelessly it is
-worse. The average bridge underperforms. Most bridges fail.</p>
-<h2>Why the far bridges collapse</h2>
-<p>The inverted-U has a mechanism, and it&#39;s the same one Nooteboom named: you can only
-combine what you can <em>absorb</em>. To weld two distant fields together you need enough of
-a shared base to understand both well enough to see the join -- what the literature
-calls absorptive capacity. Past some distance, the two bodies of knowledge are so
-foreign to each other that nobody in the room can hold both, and the &quot;combination&quot;
-never actually happens. The reach is attempted; the bridge isn&#39;t built.</p>
-<p>The supporting evidence is all about what <em>rescues</em> a distant bridge -- which tells
-you what&#39;s missing when it collapses. <a href="https://doi.org/10.1002/smj.2615">Caner, Cohen &amp; Pil
-(2017)</a> find that firms struggling with too much or
-too little internal variety do better when an alliance partner supplies knowledge in
-a <em>familiar</em> domain -- a handhold. <a href="https://doi.org/10.1016/j.respol.2017.10.005">Subramanian, Bo &amp; Kah-Hin
-(2018)</a> find the costs of distance are
-mitigated when partners share a more homogeneous knowledge base underneath.
-<a href="https://doi.org/10.1111/jpim.12055">Kelley, Ali &amp; Zahra (2013)</a> find that
-breakthrough patents draw on diverse knowledge from <em>other</em> organizations -- but lean
-on <em>geographic proximity</em> to integrate it, because integration is the hard part.
-And <a href="https://doi.org/10.1093/icc/dtab013">Huo (2021)</a> finds the net effect of
-technological distance on a co-invented patent&#39;s quality flips sign depending on the
-<em>structure</em> of the collaboration: negative when partners are otherwise similar,
-positive when the bridge is properly built across distinct regions and networks. The
-distance is the same; whether it pays depends entirely on whether it gets crossed.</p>
-<p>So &quot;bridge distant fields&quot; is incomplete advice. The complete version is: <em>reach for
-a distant field, but only as far as you can still absorb, and only if you can supply
-the shared base -- or the people -- to actually integrate it.</em> Which brings us to the
-two halves of the puzzle.</p>
-<h2>Celebrated and starved</h2>
-<p>If distant bridging is a fat-tailed, mostly-failing bet, then a system that judges
-research on <strong>averages</strong> and <strong>short time windows</strong> will systematically punish it --
-even when the bet is collectively worth making. And that is exactly what we see.</p>
-<p><strong>Funding.</strong> The most striking single result is <a href="https://doi.org/10.1038/nature18315">Bromham, Dinnage &amp; Hua
-(2016)</a>, who took <strong>all 18,476 proposals</strong>
-submitted to the Australian Research Council over five years and measured how far
-each one spanned across fields. The more interdisciplinary the proposal, the <strong>lower
-its probability of being funded</strong> -- a consistent negative relationship that survived
-controls for the number of collaborators, the primary field, and the type of
-institution. The thing every funding agency says it wants is the thing its panels
-are quietly least likely to fund.</p>
-<p><strong>Publishing and prestige.</strong> <a href="https://doi.org/10.1016/j.respol.2012.03.015">Rafols, Leydesdorff, O&#39;Hare, Nightingale &amp; Stirling
-(2012)</a> show how this compounds: the
-top-ranked journals in a field span a <em>narrower</em> set of disciplines than lower-ranked
-ones, so evaluation systems built on journal rankings exhibit a &quot;systematic bias in
-favour of mono-disciplinary research.&quot; Interdisciplinary units look worse on the
-metrics not because they do worse work but because the metrics are shaped like a
-single discipline.</p>
-<p><strong>Citations and time.</strong> Even when interdisciplinary work does land, the reward
-arrives late. <a href="https://doi.org/10.1016/j.joi.2023.101468">Zhang, Wang, Du &amp; Havlin (2024)</a>
-find that interdisciplinary papers take significantly <strong>longer to reach their citation
-peak</strong> -- a delay that&#39;s nearly universal across fields and decades, and that goes
-beyond the usual rich-get-richer dynamics. So any evaluation using a short citation
-window mechanically understates interdisciplinary work, because it&#39;s measuring the
-tail before the tail has arrived. And the citation relationship itself is, once again,
-an inverted-U: <a href="https://doi.org/10.1371/journal.pone.0135095">Yegros-Yegros, Rafols &amp; D&#39;Este (2015)</a>
-find that variety, balance, <em>and</em> disparity each have a hump-shaped relationship with
-citations, with <em>distal</em> (most disparate) interdisciplinarity the part that gets
-discounted -- either because it fails more often or because audiences are wary of
-papers that mix wildly different traditions.</p>
-<p><strong>Careers.</strong> Put it together at the level of a scientist and you get the title of
-<a href="https://doi.org/10.1177/0001839216665364">Leahey, Beckman &amp; Stanko (2017)</a>:
-&quot;Prominent but Less Productive.&quot; Across roughly 900 scientists and 32,000 papers,
-doing interdisciplinary work <em>lowers</em> a scientist&#39;s publication output -- the
-cognitive and coordination costs of spanning fields are real -- even as it <em>raises</em>
-the visibility of the papers that do get out. A production penalty with an impact
-premium: you publish less, but what you publish travels further. For an individual
-deciding how to spend a career, that is a genuinely double-edged deal, and a rational
-person facing a tenure clock might well decline it.</p>
-<p>None of these gatekeepers is being irrational. They&#39;re responding to the real
-distribution: most distant bridges fail, and the failures are visible now while the
-jackpots are rare and slow. The trouble is that <em>averaging over a fat-tailed bet
-throws away the whole reason to make it.</em> The expected value of a hundred distant
-attempts can be excellent even though the median attempt is a dud -- and a system
-that funds the median starves the portfolio.</p>
-<p>A quick back-of-the-envelope on the stakes. If a distant-bridge portfolio hits the
-top tier at ~9 per 100 versus ~5 for the safe pile, then an evaluator who can&#39;t see
-the tail -- who funds on average impact or a three-year citation count -- and so
-defaults to the conventional projects gives up something like <strong>4 extra top-tier
-breakthroughs per 100 funded.</strong> That is the price of judging a lottery by its losing
-stubs.</p>
-<h2>The team is the bridge</h2>
-<p>There&#39;s a way out of the absorptive-capacity trap, and it&#39;s the most useful nuance in
-this whole area: you don&#39;t need <em>one mind</em> to span the distance if you have <em>several
-minds</em> who collectively do. This is where the distance story becomes a story about
-teams -- and where it diverges most sharply from the lone-inventor framing of the
-novelty post.</p>
-<p>The sharpest evidence is <a href="https://doi.org/10.1177/00018392211027512">Vestal &amp; Danneels (2022)</a>,
-who study <strong>834 multi-cluster R&amp;D teams</strong> in nanotechnology -- teams whose members sit
-in different geographic and technological &quot;hot spots.&quot; The technological distance
-between those clusters has -- you can guess by now -- an <strong>inverted-U with the team&#39;s
-chance of a breakthrough</strong>: a moderate gap between specialties is ideal, too large a
-gap and the team can&#39;t integrate. But the crucial finding is what determines whether
-the gap gets bridged: the density of <strong>inter-cluster ties</strong>, the actual collaborative
-links running <em>across</em> the distance. Teams with the connective tissue to move
-knowledge between their distant pockets turn distance into breakthroughs; teams
-without it just have distance.</p>
-<p>Two more pieces fit here. Back in the Uzzi data, <strong>teams were 37.7% more likely than
-solo authors</strong> to insert a novel, distant combination into an otherwise familiar
-base -- the winning recipe is easier to pull off with more than one specialist in the
-room. And <a href="https://doi.org/10.1287/mnsc.1120.1572">Gruber, Harhoff &amp; Hoisl (2013)</a>
-find that inventors trained as <em>scientists</em> span technological boundaries more readily
-than those trained as engineers, a reminder that the ability to bridge is a specific,
-unevenly distributed skill. The bridge, in other words, is not the gap -- it&#39;s the
-people and ties that reach across it. Assemble distance without the means to integrate
-it and you&#39;ve built a chasm, not a bridge.</p>
+<p>The average isn&#39;t reliably lower elsewhere either. <a href="https://doi.org/10.1287/orsc.2019.1328">Kneeland, Schilling &amp; Aharonson
+(2020)</a> pick out the 7.88% of US patents applied for
+between 1990 and 2000 that lay at least two steps away from any existing patent. These
+outliers come disproportionately from inventors and teams who had patented across many
+technology fields. They are cited <em>more</em> than other patents, 20.8 times against 17.0 on
+average and 10 against 8 at the median. That is a raw comparison, with nothing held fixed.</p>
+<p>My reading: a wider spread is plausible, a lower average depends on the setting, and where
+the chance of a top result has been traced along a scale of distance, as Keijl et al. and
+Vestal &amp; Danneels do, it falls at the far end.</p>
+<h2>What holds a bridge up</h2>
+<p>Why would distance stop paying? The usual answer, and Nooteboom&#39;s, is that you can only
+combine what you can absorb. Novelty grows with distance, mutual understanding shrinks, and
+at some point the second effect wins. It is a sensible story, but it is mostly inferred from
+the hump rather than observed.</p>
+<p>Vestal &amp; Danneels come closest to observing it. They take 834 nanotechnology patents of
+American firms, each by a team of at least three inventors spread over several of 13
+research hot spots, and compare teams by how different the technology of those places is.
+One standard deviation beyond the best distance, the chance of a top-5% patent is 81.1%
+lower. Teams whose members had already patented together <em>across</em> places could go further
+before the decline set in: their peak moves from 0.428 to 0.550. Teams tied tightly
+<em>within</em> places reach it much sooner, at 0.102. With 74 breakthroughs in the whole sample, I
+trust the direction more than the sizes. The distance here is also between places. When the
+authors looked for the same hump in the distance between team members&#39; own expertise, they
+didn&#39;t find one.</p>
+<p>Beyond that, the evidence on common ground points both ways. Caner and co-authors find that
+drug firms whose own patents are very concentrated or very scattered do better with
+technologically close partners, while firms in between do better with distant ones.
+<a href="https://doi.org/10.1016/j.respol.2017.10.005">Subramanian, Bo &amp; Kah-Hin (2018)</a>, going by
+its abstract, finds among small biotechnology firms that distance between alliance partners
+costs less when both draw on similar underlying knowledge. And <a href="https://doi.org/10.1111/jpim.12055">Kelley, Ali &amp; Zahra
+(2013)</a> compare 298 of the most cited US drug and
+semiconductor patents with less cited ones. The top patents span more technical fields but
+build on patents from their own country, which, the authors suggest, may make integration
+easier.</p>
+<p>Against that, <a href="https://doi.org/10.1093/icc/dtab013">Huo (2021)</a> examines 18,575 US patents
+co-invented by pairs of firms and finds no overall link between technological distance and
+later citations. Distance goes with fewer citations when the two firms share a country and a
+network, and with more when they differ in both. If common ground were what holds a bridge
+up, I&#39;d expect the reverse.</p>
+<p>People matter as well. In the Uzzi data, papers with three or more authors are 37.7% more
+likely than solo papers to have an atypical tail (49.7% against 36.1%), and they keep the
+conventional core. <a href="https://doi.org/10.1287/mnsc.1120.1572">Gruber, Harhoff &amp; Hoisl (2013)</a>
+surveyed 1,880 inventors of European patents, living in Germany, and find that those with a
+science degree span more technology fields than those with an engineering degree. None of
+this shows that assembling a team builds the bridge. Inventors with better track records
+also end up on <a href="broader-teams-selection.html">broader teams</a>.</p>
+<h2>Praised, then marked down</h2>
+<p>Now the second piece of wisdom. Does crossing fields get punished?</p>
+<p><strong>Grants.</strong> <a href="https://doi.org/10.1038/nature18315">Bromham, Dinnage &amp; Hua (2016)</a> scored all
+18,476 proposals to the Australian Research Council&#39;s Discovery Programme from 2010 to 2014
+on how evenly they spread over how distant fields. The more spread out the proposal, the
+lower its chance. Reading off their fitted line, it falls from 20.5% for a single-field
+proposal to 14.7% at maximum spread. The pattern survives accounting for the number of
+collaborators, the main field and the type of institution. It is still a correlation, and
+the authors say themselves that the average quality of interdisciplinary proposals may
+differ.</p>
+<p><strong>Rankings.</strong> <a href="https://doi.org/10.1016/j.respol.2012.03.015">Rafols, Leydesdorff, O&#39;Hare, Nightingale &amp; Stirling
+(2012)</a> compare three British centers for
+innovation studies with three leading business schools. The journal ranking used for
+business schools reserves its top grade for management, business and finance, so the more
+interdisciplinary centers look clearly weaker on it. Citation-based measures give no such
+clear result. The authors see &quot;a systematic bias in favour of mono-disciplinary research&quot;.
+Bear in mind that this is six units in one corner of one country&#39;s system.</p>
+<p><strong>Timing.</strong> <a href="https://doi.org/10.1016/j.joi.2023.101468">Zhang, Wang, Du &amp; Havlin (2024)</a>
+use 16.5 million journal articles published between 1970 and 2007. The most
+interdisciplinary 5% take 8.6 years on average to reach their citation peak, the least
+interdisciplinary 5% take 7.1. With team, author, institution, field and journal taken into
+account, the most interdisciplinary 30% take 8.6% longer than the rest. So a short citation
+window does undercount this work, though by less than the word &quot;delayed&quot; might suggest.</p>
+<p><strong>Output.</strong> Leahey&#39;s scientists pay in quantity. Going from the 20th to the 80th percentile
+of interdisciplinarity goes with 24 articles instead of 26, and with 297 citations instead of
+253. Weighing the two, the authors conclude that it &quot;depresses productivity more than it
+increases citations&quot;, and add that they can&#39;t say whether the trade is good or bad for the
+scientist. The loss of articles shows up only when the fields are far apart; simply citing more
+fields goes with <em>more</em> articles. And the authors&#39; extra checks point to slow, hard
+coordination rather than to hostile referees. &quot;Prominent but Less Productive&quot; is how they
+sum it up.</p>
 <h2>Objection! Isn&#39;t this just &quot;novelty&quot;?</h2>
-<p>The first thing a careful reader should worry about: is &quot;distance between fields&quot;
-really distinct from plain &quot;novelty,&quot; or am I relabeling the same variance result?</p>
-<p>It&#39;s a fair challenge, and the honest answer is that the two are <em>related but not
-identical.</em> Novelty (as in the <a href="novelty-high-variance-bet.html">companion post</a>) is
-about making <em>any</em> unusual combination; the distance literature isolates one specific
-flavor -- how <em>far apart</em> the combined fields are -- and finds that this dimension has
-its own signature. The decomposition matters: <a href="https://doi.org/10.1371/journal.pone.0135095">Yegros-Yegros et al.
-(2015)</a> split interdisciplinarity into
-variety, balance, and <em>disparity</em>, and it&#39;s disparity -- distance -- that behaves
-worst. <a href="https://doi.org/10.1007/s11192-023-04662-0">Ke (2023)</a>, studying how
-biomedical papers get cited by patents, finds the same split: spanning <em>more</em> fields
-(variety) and spanning them <em>evenly</em> (balance) help, but spanning <em>distant</em> fields
-(disparity) offsets the gain on the extensive margin while raising impact intensity
-conditional on landing. Distance is doing distinct work, and it is the part that both
-fattens the tail and thins the middle. So this isn&#39;t a synonym for novelty; it&#39;s the
-specific sub-component that the &quot;bridge distant fields&quot; slogan is actually about.</p>
+<p>Related, but not the same. Novelty asks whether a combination is new. Distance asks how far
+apart its parts are, and it behaves differently from the other ingredients of
+interdisciplinarity. Yegros-Yegros and co-authors separate the number of fields a paper
+cites, how evenly it cites them and how distant they are. More fields go with more citations;
+evenness and distance go with fewer. An overall index that folds the three together shows no
+significant relation with citations. Ke&#39;s biomedical papers agree on the number of fields
+and on distance, and disagree on evenness. &quot;Be interdisciplinary&quot; bundles things that pull
+in opposite directions.</p>
 <h2>Objection! Maybe the gatekeepers are right</h2>
-<p>The deeper objection: if most distant bridges fail, maybe funders and referees are
-<em>correctly</em> steering scarce money toward safer, higher-expected-value work. Maybe the
-penalty is just good risk management.</p>
-<p>I think this is half right and half wrong, and the line between them is the whole
-argument. It&#39;s right that a <em>single</em> distant bet is a bad bet -- a lone researcher
-staking one project on a far-flung bridge faces mostly the failure tail. It&#39;s wrong
-as a verdict on the <em>portfolio.</em> The breakthroughs that move fields disproportionately
-come from these bridges (Uzzi; Kneeland; Esposito), and their value is enormous and
-slow to show up (Zhang et al.). A funder holding a hundred bets is exactly the agent
-who <em>should</em> tolerate the variance -- and is exactly the agent currently judging each
-bet by its median outcome and three-year citations. The mismatch isn&#39;t that distance
-is good and gatekeepers are dumb; it&#39;s that distance is a <em>portfolio</em> play being
-evaluated with <em>single-bet</em>, short-horizon tools. That&#39;s a fixable design flaw, not a
-law of nature.</p>
-<p>Where I&#39;d hedge hardest is <strong>causality.</strong> Almost all of this evidence is
-correlational: distant work <em>turns out</em> to be more variable and worse-rewarded, but we
-rarely get to randomize distance. The inverted-U could partly reflect <em>who</em> attempts
-distant bridges rather than the distance itself. The cleaner quasi-experimental
-results in the broader novelty literature nudge <em>incentives</em> toward risk rather than
-distance directly. So I hold the <em>shape</em> of the relationship with more confidence than
-any specific causal magnitude.</p>
+<p>Maybe panels turn down far-flung proposals because they are worse bets. The evidence can&#39;t
+rule that out, and one detail speaks for it. The Australian penalty comes from distance and
+evenness, the same two ingredients that go with fewer citations in Yegros-Yegros et al. On
+this point the panels and the five-year citation record agree.</p>
+<p>Two things speak against it. Five years may be too early. Yegros-Yegros and co-authors
+themselves point to another study in which distance goes with fewer citations over three
+years and more over thirteen. And the average is the wrong yardstick for a funder who holds
+many projects and wants a few big successes. On the Uzzi numbers, 100 papers with a
+conventional core and an atypical tail contain about 3 more hits than 100 plain conventional
+ones. If the reach <em>caused</em> that difference, which this design can&#39;t show, a panel that
+shuns every unusual pairing gives up those 3.</p>
+<p>But notice what the portfolio argument does not cover. It is an argument for anchored
+reaches. It gives no reason to fund distance for its own sake, because without the familiar
+core the advantage is gone.</p>
 <h2>Bottom line</h2>
-<p>I read the evidence like this. That breakthroughs are <strong>over-represented at the
-borders between distant fields</strong> is well supported. That the <strong>average</strong> distant
-bridge underperforms and <strong>most fail</strong> -- the inverted-U of distance -- is one of the
-more reliably replicated patterns in the innovation literature, though it is largely
-correlational. That interdisciplinary work is <strong>systematically under-rewarded</strong> by
-funding, publishing, citation, and career metrics is convergent across several large
-studies. Stack them and the paradox dissolves: cross-field bridging is a low-hit-rate,
-fat-tailed, slow-paying bet, simultaneously the source of the biggest wins and a
-loser on average -- and our evaluation machinery, built for averages and short
-horizons, reliably picks the wrong tail to optimize against.</p>
-<p>The practical upshots are concrete. <strong>Reach a moderate distance, not the maximum</strong> --
-the sweet spot of the inverted-U beats the far edge. <strong>Anchor the reach in a
-conventional base</strong> -- the Uzzi recipe, conventional core plus distant dash, not
-distance for its own sake. <strong>Bridge with teams and ties, not lone heroics</strong> -- supply
-the absorptive capacity the gap demands. And if you <em>fund</em> research, <strong>hold distance
-in a portfolio and judge it on long horizons</strong>, because the entire case for the bet is
-a tail you cannot see in a three-year window. The slogan &quot;bridge distant fields&quot; isn&#39;t
-wrong. It&#39;s just dangerously incomplete -- it names the jackpot and hides the pile of
-losing stubs, and most people who follow it end up holding stubs.</p>
+<p>That the best odds go with a distant element on a familiar base is fairly convincing. It
+shows up in millions of papers and in US biopharmaceutical patents, with different measures
+and different authors, though only as a correlation. That more distance eventually stops
+paying is a recurring finding, but the turning point moves with the setting, and in some
+samples most of the data already lie beyond it. That distance is a lottery ticket is not
+established: of the four studies that can test it, one comes close. Interdisciplinary work
+is funded less often, ranked lower and cited later in the places where this was studied, and
+whether that reflects bias or judgment is open.</p>
+<p>For a researcher, I&#39;d take this to mean: keep most of the work on ground you know and make
+one real reach. For a team that has to span a gap, look for people who have already worked
+together across it. For a funder, don&#39;t reward distance as such, don&#39;t punish a
+well-anchored reach, and wait longer than a few years before judging it.</p>
 <h2>What we don&#39;t know</h2>
 <ul>
-<li><strong>Is the tail worth the price?</strong> No one has really computed the <em>risk-adjusted</em>
-social return to distant bridging -- whether the rare jackpots actually pay for the
-many failures, and for which funders. The portfolio argument is a logic, not a
-measured number.</li>
-<li><strong>How far is too far?</strong> The inverted-U says there&#39;s an optimum, but where it sits --
-and whether it shifts by field, era, or the availability of bridge-builders -- is
-largely uncharted. &quot;Moderate distance&quot; is easy to say and hard to operationalize ex
-ante.</li>
-<li><strong>Causality.</strong> We mostly observe that distant work is more variable and less
-rewarded; we rarely get to <em>assign</em> distance. A clean natural experiment that pushes
-otherwise-similar projects to span more or less distance would sharpen all of this.</li>
-<li><strong>Does the AI/large-team era change the bridging cost?</strong> If models lower the cost of
-absorbing a distant field, the inverted-U&#39;s peak could move outward -- making far
-bridges cheaper to cross and the historical penalty partly an artifact of how
-expensive integration used to be.</li>
-<li><strong>Citations aren&#39;t welfare.</strong> Almost every outcome here is a citation or patent
-count. The breakthroughs that matter most for human welfare need not be the ones
-that show up brightest in the tail of a citation distribution.</li>
+<li><strong>Does the reach cause the hit?</strong> No study here assigns distance at random, or by an
+accident of policy. People who make anchored reaches may be better scientists to begin
+with.</li>
+<li><strong>How badly do failed bridges fail?</strong> The studies count hits, or average the citations of
+work that was published or patented. Abandoned projects are invisible, and that is where I
+would expect most failed bridges to be.</li>
+<li><strong>Are the panels right?</strong> Following funded and rejected proposals for fifteen years would
+tell us. The Australian study has the scores but not the outcomes.</li>
+<li><strong>Can the peak move?</strong> If artificial intelligence makes a distant field cheaper to absorb,
+the best distance could grow. That is speculation; nothing here tests it.</li>
+<li><strong>Citations aren&#39;t welfare.</strong> Almost every outcome here is a citation or patent count. The
+breakthroughs that matter most for people need not be the ones that are cited most.</li>
 </ul>
 <h2>Related reading</h2>
 <ul>
-<li><a href="novelty-high-variance-bet.html">Novelty is a high-variance bet — at least in patents</a> -- the companion
-post, on why novel knowledge combinations in general raise the variance of impact
-more than the mean. This post is its field-distance, low-hit-rate, team-level cousin:
-there, novelty is a lottery for the individual inventor; here, <em>distance</em> between
-fields is a fat-tailed bet that the funding and evaluation system misprices.</li>
+<li><a href="novelty-high-variance-bet.html">Novelty is a high-variance bet — at least in patents</a> -- the
+companion post, on what new combinations do to the average and to the spread.</li>
+<li><a href="broader-teams-selection.html">Broader teams probably don&#39;t invent more — they&#39;re mostly where the good inventors
+are</a> -- on why a team that spans fields is not proof that
+spanning fields works.</li>
 </ul>
 <hr>
 <p><em>Sources: <a href="bridging-distant-fields-sources.html">see the papers cited in this post</a>. Every empirical claim above is traceable to one of them.</em></p>
