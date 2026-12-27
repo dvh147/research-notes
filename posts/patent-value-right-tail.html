@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Most patents are worth almost nothing — and a few are worth a fortune</title>
-<meta name="description" content="The private value of patents is extraordinarily right-skewed — a small minority captures most of the total value while the median patent is worth very little — so averages and raw patent counts badly misdescribe inventive output.">
+<title>Most patents are worth far less than the average — and a few are worth a fortune</title>
+<meta name="description" content="The private value of patents is heavily right-skewed whichever way it is measured: a small minority holds most of the value and the typical patent is worth well under half of the average in every large study, so averages and raw patent counts misdescribe inventive output.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -15,237 +15,281 @@
 </header>
 <main>
 <article class="post"><a class="back" href="../index.html">&larr; all notes</a>
-<p class="meta"><time>2026-06-07</time> &middot; 13 min read &middot; <span class="tag">innovation</span> <span class="tag">patents</span> <span class="tag">economics-of-science</span></p>
-<aside class="status unchecked"><p><strong>Not yet checked against the full papers.</strong> This note was written from abstracts and web sources. Treat its numbers, and its wording of what each paper shows, with extra care.</p></aside>
-<p>In 2001 the U.S. Patent Office granted patent 6,329,919 to IBM. The invention was a
-&quot;system and method for providing reservations for restroom use&quot; — software to let
-airline passengers reserve a spot in the queue for the lavatory. It is a real patent.
-It was also, by the only test that ultimately matters, close to worthless: IBM
-eventually stopped paying the modest annual fee required to keep it alive, and the
-patent lapsed. Nobody was willing to spend even renewal money to hold onto it.</p>
-<p>That same year, the Patent Office granted patent 6,317,722 to Amazon, covering the
-use of electronic shopping carts to generate personalized recommendations — the
-now-ubiquitous &quot;customers who bought this also bought.&quot; When the patent issued,
-Amazon&#39;s stock jumped 34% over two days, adding roughly <strong>$900 million</strong> to the
-company&#39;s market value. One patent. Nine hundred million dollars.</p>
-<p>Both of these are in the same dataset, counted the same way, each &quot;one patent.&quot; If
-you summarize American invention by counting patents — or by reporting the value of
-the <em>average</em> patent — you are averaging the airplane toilet and the recommendation
-engine and reporting the result as though it described a typical invention. It
-describes nothing. The central fact about the private value of patents is that it
-lives almost entirely in the right tail: <strong>most patents are worth almost nothing,
-and a tiny fraction are worth a fortune.</strong> This isn&#39;t a quirk of one database or one
-clever measure. It is one of the most robust regularities in the economics of
-innovation, and it should change how you read every patent count you ever see again.</p>
-<p>(Those two examples come straight from <a href="https://doi.org/10.1093/qje/qjw040">Kogan, Papanikolaou, Seru, and Stoffman&#39;s
-2017 study</a> in the <em>Quarterly Journal of
-Economics</em>, which I&#39;ll lean on heavily below.)</p>
-<h2>Four ways to price a patent, and they all agree</h2>
-<p>The reason to believe the skew is real — and not an artifact of how someone happened
-to measure value — is that economists have priced patents four genuinely different
-ways, with four different kinds of measurement error, and gotten the same shape every
-time.</p>
-<p><strong>Renewals.</strong> Patents must be renewed periodically, for a fee that rises over the
-patent&#39;s life. A rational owner pays the fee only if the patent is still worth more
-than the fee. Watching <em>when</em> owners let patents lapse therefore reveals a lower bound
-on what each patent is worth — the logic of treating a patent as a financial option,
-developed by Ariel Pakes and Mark Schankerman in the 1980s. <a href="https://doi.org/10.2307/2555817">Schankerman&#39;s 1998
-study</a> of French renewals in the <em>RAND Journal of
-Economics</em> found the value distribution &quot;highly skewed,&quot; and concluded that patent
-protection is &quot;a significant, but not the major, source of private returns to inventive activity.&quot;</p>
-<p><strong>Surveys.</strong> You can simply ask the people who own or invented a patent what it is
-worth. <a href="https://doi.org/10.1016/S0048-7333(02)00124-5">Harhoff, Scherer, and Vopel (2003)</a>
-did this for a sample of valuable German patents, and <a href="https://doi.org/10.1016/j.respol.2007.07.008">Giuri and 18 coauthors
-(2007)</a> did it at continental scale,
-surveying the inventors behind thousands of European patents about the minimum price
-at which they would have sold the rights.</p>
-<p><strong>Stock-market reactions.</strong> Kogan and coauthors read each patent&#39;s value off the
-stock market: when a public firm is granted a patent, the bump in its share price over
-the next three days — filtered for noise — is the market&#39;s estimate of that patent&#39;s
-private value. They did this for <strong>1.8 million</strong> U.S. patents granted between 1926 and
-2010.</p>
-<p><strong>Auction prices.</strong> Most directly of all, you can look at what patents actually sell
-for. <a href="https://doi.org/10.1016/j.respol.2013.07.013">Fischer and Leidinger (2014)</a>
-used real transaction prices from Ocean Tomo&#39;s patent auctions.</p>
-<p>Renewals, surveys, asset prices, auction prices. These methods share no common
-machinery and fail in different ways. And every one of them finds the same thing: a
-left wall of near-worthless patents, a long thin tail of enormously valuable ones, and
-almost nothing that looks &quot;typical.&quot; When four independent instruments give the same
-reading, you stop worrying that the reading is an instrument error.</p>
+<p class="meta"><time>2026-06-07</time> &middot; 12 min read &middot; <span class="tag">innovation</span> <span class="tag">patents</span> <span class="tag">economics-of-science</span></p>
+<aside class="status checked"><p><strong>Checked</strong> on 27 December 2026 against the full text of 13 of the 14 papers it cites. What it says about the other one rests on an abstract or a secondary source. <strong>What changed:</strong> The title no longer says ‘almost nothing’, because the typical patent is worth about $7,000 by one method and $3 million by another. A value of $1 million per citation was credited to a study that does not report it, and the claim that measurement errors always hide more skew now stands for one method only.</p></aside>
+<p>In 2001 the U.S. Patent Office granted IBM patent 6,329,919, a &quot;system and method for
+providing reservations for restroom use.&quot; It lets airline passengers book a spot in the
+queue for the lavatory. It is a real patent, and it proved close to worthless to its
+owner. IBM stopped paying the fees that keep a U.S. patent in force, and the patent
+lapsed.</p>
+<p>The same year the office granted Amazon patent 6,317,722, on using electronic shopping
+carts to generate personal recommendations, the now-familiar &quot;customers also bought.&quot;
+Amazon&#39;s stock rose 34% in the two days after the announcement, adding about <strong>$900
+million</strong> to the company&#39;s market value.</p>
+<p>Both examples come from <a href="https://doi.org/10.1093/qje/qjw040">Kogan, Papanikolaou, Seru, and Stoffman
+(2017)</a>, who use stock prices to value 1.8 million
+U.S. patents. They would not credit the full $900 million to the patent, because their
+method treats most of any such jump as noise. But the contrast stands, and each of these
+counts as one patent. Count patents, or quote the value of the average one, and you blend
+the lavatory queue with the recommendation engine into a figure that describes neither.</p>
+<p>That contrast is the normal state of affairs. Economists have priced patents in four main
+ways, and the pattern recurs: <strong>most patents are worth far less than the average, and a few
+are worth a fortune.</strong> The methods disagree enormously about the level, and somewhat about
+how extreme the shape is. But they agree on the shape, and it should change how you read
+every patent count you see.</p>
+<h2>Four ways to price a patent</h2>
+<p><strong>Renewal fees.</strong> A patent lapses unless its owner keeps paying for it. In the United
+States the fees fall due three times, 3.5, 7.5, and 11.5 years after the grant; in France
+they are annual and rise with age. An owner who lets a patent go shows that keeping it was
+worth less than the fee, and the pattern of lapses across thousands of patents shows how
+values are spread. Ariel Pakes and Mark Schankerman developed the idea in the 1980s.
+<a href="https://doi.org/10.1016/j.respol.2008.02.005">Bessen (2008)</a> applies it to almost all
+U.S. patents issued in 1991, and <a href="https://doi.org/10.2307/2555817">Schankerman (1998)</a> to
+patents applied for in France between 1969 and 1987. The blind spot is the top. The best
+patents are all renewed, so their values have to be extrapolated from an assumed curve.</p>
+<p><strong>Surveys.</strong> You can ask, with the benefit of hindsight, for the lowest price at which the
+owner would have sold. <a href="https://doi.org/10.1016/S0048-7333(02)00124-5">Harhoff, Scherer, and Vopel
+(2003)</a> put that question to the German
+owners of patents first filed in 1977 and kept in force for the full term, until 1995, and
+got answers for 772 of them. <a href="https://doi.org/10.1016/j.respol.2007.07.008">Giuri and 19 coauthors
+(2007)</a> put it to the inventors of 9,017
+European patents first filed between 1993 and 1997. Selling a patent means giving up
+everything it protects, so these values should run higher than renewal values.</p>
+<p><strong>Stock prices.</strong> Kogan and coauthors follow the share price of listed U.S. firms for
+three days from the day a patent is granted, for grants between 1926 and 2010. How much of
+the move belongs to the patent is an estimate. They have to assume a shape for the values,
+and patents granted to one firm on the same day split the total equally.</p>
+<p><strong>Auctions.</strong> <a href="https://doi.org/10.1016/j.respol.2013.07.013">Fischer and Leidinger (2014)</a>
+use the prices paid for 573 U.S. patents at Ocean Tomo&#39;s auctions between 2006 and 2009.
+The prices are real but the sample is hand-picked. Owners chose what to sell, the reserve
+price was $10,000 unless the seller set another, and patents sold in a bundle were each
+given the bundle&#39;s average price.</p>
+<p>These sources are separate and fail in different ways, which is why I trust the shape they
+share. The studies are less separate than they look. Three of those I cite use the same
+survey of 1977 patents, two use the same survey of European inventors, and Dietmar Harhoff
+co-wrote six of the papers in this post. So I count two sets of renewal records, two
+surveys, one set of stock prices, and one auction house, not a dozen confirmations.</p>
 <h2>How skewed is &quot;skewed&quot;?</h2>
-<p>Skew is one of those words that has lost its force from overuse, so let me put numbers
-on it.</p>
-<p>The single most useful summary comes from <a href="https://doi.org/10.1016/S0048-7333(99)00089-X">Scherer and Harhoff
-(2000)</a>, who assembled <em>eight</em> separate
-datasets of returns to inventions and innovations — German patents, U.S. university
-licenses, startup-company outcomes, and more. Across all eight, <strong>the top 10% of
-projects captured between 48% and 93% of the total value.</strong> Not 60/40, not even the
-folkloric 80/20 — in several of their samples it was closer to 90/10. A tenth of the
-inventions were essentially the whole game.</p>
-<p>Now look at the gap between the average and the typical. In a symmetric distribution
-the mean and the median sit on top of each other. In the patent-value distribution
-they are wildly far apart, because the mean is dragged upward by the tail:</p>
-<ul>
-<li><a href="https://doi.org/10.1016/j.respol.2008.02.005">Bessen&#39;s (2008)</a> renewal-based
-estimates put the <em>mean</em> value of a U.S. patent (1991 cohort) at roughly <strong>$78,000</strong>
-but the <em>median</em> at only about <strong>$7,000</strong> — the average patent is worth about eleven
-times the typical one.</li>
-<li>Kogan and coauthors, pricing patents off the stock market, call their distribution
-&quot;fat-tailed&quot; in so many words and report a <em>median</em> patent value of about <strong>$3.2
-million</strong> (in 1982 dollars), with the mean far above it.</li>
-<li>For European patents, <a href="https://doi.org/10.1057/emr.2008.10">Gambardella, Harhoff, and Verspagen
-(2008)</a> estimate a mean above <strong>€3 million</strong>, a
-median about a tenth of that (~€300,000), and a <em>mode</em> — the single most common
-value — of just a few thousand euros.</li>
-</ul>
-<p>And the left wall is crowded. In the European inventor survey, <strong>about 68% of all
-patents were worth less than €1 million</strong> to their owners — many far less. A large
-share of patents, in the inventor-survey work of <a href="https://doi.org/10.1016/j.respol.2016.03.021">Torrisi and coauthors
-(2016)</a>, are never used internally or
-licensed out at all: &quot;sleeping&quot; patents filed to block rivals or just in case, that do
-nothing and earn nothing. The median patent isn&#39;t a modest success. It&#39;s mostly a
-near-miss.</p>
-<p>Here is a toy version of the whole distribution, deliberately crude. Imagine a firm
-files 100 patents. Ninety of them turn out to be worth $10,000 each. Nine are worth
-$1 million each. One is worth $100 million. The total value is $0.9M + $9M + $100M ≈
-$110 million. The <strong>mean</strong> patent is &quot;worth&quot; $1.1 million — a number that describes
-not one single patent in the portfolio. The <strong>median</strong> is $10,000. And the top 1% of
-patents — that one blockbuster — holds <strong>91%</strong> of the value. That stylized split is
-almost exactly what Scherer and Harhoff found in real data. The average is a centaur:
-an arithmetic creature that corresponds to nothing you can point at.</p>
+<p>In a symmetric distribution the average equals the median, the value in the middle. Here
+the two are far apart:</p>
+<table>
+<thead>
+<tr>
+<th>Priced by</th>
+<th>Patents</th>
+<th>Average</th>
+<th>Median</th>
+<th>Average ÷ median</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Renewal fees (Bessen)</td>
+<td>U.S. owners, issued 1991</td>
+<td>$78,000</td>
+<td>$7,200</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Renewal fees (Schankerman)</td>
+<td>France, applied for in 1970, four fields</td>
+<td>$4,300 to $19,800</td>
+<td>$1,600 to $3,200</td>
+<td>3 to 6</td>
+</tr>
+<tr>
+<td>Inventor survey (<a href="https://doi.org/10.1057/emr.2008.10">Gambardella, Harhoff, and Verspagen 2008</a>)</td>
+<td>eight European countries, 1993–1997</td>
+<td>€3.1 million</td>
+<td>€397,000</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Stock prices (Kogan and coauthors)</td>
+<td>listed U.S. firms, 1926–2010</td>
+<td>$10.4 million</td>
+<td>$3.2 million</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Auctions (Fischer and Leidinger)</td>
+<td>four main fields, sold 2006–2009</td>
+<td>$117,000 to $215,000</td>
+<td>$46,000 to $143,000</td>
+<td>1.5 to 2.7</td>
+</tr>
+</tbody></table>
+<p><em>Dollars of 1992 for Bessen, 1980 for Schankerman, and 1982 for Kogan and coauthors. The
+inventor-survey row comes from a curve fitted to the answers.</em></p>
+<p>Outside the auctions, the typical (median) patent is worth between about a tenth and
+two-fifths of the average. The auctions look milder, partly because of what is sold there:
+mostly computing and telecoms patents. In Bessen&#39;s renewal data, too, the average in that
+field is only about twice the median, against 15 times in chemicals. So the gap depends on
+the field, and the studies disagree about how. In Schankerman&#39;s French data, chemicals and
+pharmaceuticals are the two least skewed fields.</p>
+<p>The level is another matter. The medians run from under $2,000 to $3.2 million, because
+the methods price different things. Renewal fees price only the legal right, which
+Schankerman judges &quot;a significant but not the major source of private returns to R&amp;D.&quot; A
+survey price includes much of the invention itself. Kogan and coauthors say their own
+average &quot;seems a bit high.&quot; <a href="measuring-patent-value.html">A separate post</a> takes up that
+disagreement.</p>
+<p>The stock-price figures need a caution of their own. The method multiplies a small
+estimated return by the whole market value of the firm. Between the 10th and the 90th
+percentile of patents the return differs about threefold, and the dollar value about
+200-fold. So most of that spread reflects how large the firms are, and how many patents
+they were granted that day. I read these numbers as consistent with the skew and not as
+strong evidence for it.</p>
+<p>Another way to see the skew is to ask how much the best tenth holds. <a href="https://doi.org/10.1016/S0048-7333(99)00089-X">Scherer and Harhoff
+(2000)</a> did this for eight sets of data on
+inventions and innovations. <strong>The top 10% captured between 48% and 93% of the total
+value</strong>, and patents sit at the high end. The share is 81% to 85% in their surveys of
+German and U.S. owners, 84% for license royalties at Harvard, and about 92% for license
+royalties at six U.S. research universities. The royalties impress me most, because they
+are payments and not estimates. In the German survey, five patents out of 772 held 54% of
+the value.</p>
+<p>Those German patents were survivors, too. Owners let most patents go. They dropped 58% of
+the U.S. patents issued in 1991 before full term, though the last fee averaged only about
+$2,300. In Germany they dropped 87% of the domestic patents filed in 1977 that had been
+granted and had survived any challenge. Of the survivors in the survey, 27% were still
+valued below DM 100,000, about $55,000 at the 1980 exchange rate.</p>
+<p>In the European inventor survey, <strong>about 68% of patents were worth less than €1 million</strong>
+and about 8% less than €30,000. (The survey included extra patents that had been cited or
+challenged; the authors report that correcting for this changes little.) Nor is an unused
+patent always a worthless one. <a href="https://doi.org/10.1016/j.respol.2016.03.021">Torrisi and coauthors
+(2016)</a> surveyed inventors in Europe, Israel,
+the United States, and Japan about European applications first filed between 2003 and 2005.
+Some 61% had been put to commercial use, 26% were unused but had been filed to keep others
+out, and 13% were simply asleep.</p>
+<p>Here is a toy version of all this. A firm holds 100 patents: 90 worth $20,000 each, nine
+worth $500,000 each, and one worth $6 million. Together they are worth $12.3 million. The
+average is $123,000, which is not the value of any patent in the portfolio. The median is
+$20,000. The best ten patents hold 85% of the value, and the single best holds 49%. That is
+close to the German survey, where the best tenth held 84%.</p>
 <h2>Why counting patents misleads</h2>
-<p>Once you internalize the shape, a lot of standard innovation talk starts to look
-broken.</p>
-<p>&quot;Company A filed 500 patents last year, Company B filed 300, so A is more innovative.&quot;
-Maybe. But if B&#39;s 300 includes one molecule that anchors a $5 billion drug franchise
-and A&#39;s 500 are defensive filings around an aging product line, the count has the sign
-exactly backwards. Counting patents treats a lottery ticket and a winning jackpot as
-the same unit — because at the moment of filing, before the market votes, they <em>are</em>
-the same unit. The patent system is designed to be cheap to enter and expensive to
-keep, precisely so that the filer doesn&#39;t have to know in advance which is which.</p>
-<p>The averages mislead in a subtler way. Because the mean is governed by the tail, any
-average value of innovation is really a statement about a handful of blockbusters
-wearing a disguise. Report &quot;the average patent generates $X,&quot; and a reader hears
-&quot;patents typically generate around $X.&quot; But there is no &quot;typically&quot; here. The
-distribution has no meaningful center of mass. A back-of-the-envelope from the numbers
-above: if the top 10% holds ~85% of value, then <em>removing</em> the single most valuable
-patent from a large portfolio can cut the portfolio&#39;s total value by more than
-dropping the entire bottom half. Means assume that observations are interchangeable
-and that errors wash out across many of them. In a fat-tailed world, they don&#39;t wash
-out — they accumulate in the tail, where a single observation can outweigh thousands.</p>
-<p>This is why &quot;how many patents did we produce&quot; is very nearly the wrong question. The
-right question is &quot;did we catch anything in the tail,&quot; and the count barely speaks to
-it.</p>
+<p>&quot;Company A filed 500 patents last year and Company B filed 300, so A is more innovative.&quot;
+Maybe. But if one of B&#39;s patents protects a best-selling drug and A&#39;s are defensive filings
+around an aging product, the count points the wrong way.</p>
+<p>The German survey shows how far this can go. Its two most valuable patents were worth more
+than DM 80 million each. Its 403 least valuable, more than half of those valued, were worth
+at most about DM 100 million together. Two patents outweighed 403.</p>
+<p>Averages have the same weakness. The raw average in the European inventor survey is €10.9
+million, against €3.1 million from the fitted curve in the table. Leave out the 75 answers
+in the highest class, whose exact values had to be assumed, and the raw average falls to €5
+million, while the median stays where it was. Those 75 are fewer than 1% of the 8,217
+patents valued. A figure that depends so heavily on so few says little about patents in
+general.</p>
+<p>Counts are not useless. The more patents you add up, the more the luck evens out, so a
+count tells you more about an industry or a country than about a firm. But it evens out
+slowly, as the drug example below shows.</p>
 <h2>The citation trap</h2>
-<p>If raw counts are bad, the field&#39;s favorite fix is to weight patents by how often they
-are later cited, on the logic that important patents get cited more. Citation-weighting
-is a real improvement, and citations <em>are</em> correlated with value: <a href="https://ideas.repec.org/a/rje/randje/v36y20051p16-38.html">Hall, Jaffe, and
-Trajtenberg (2005)</a> found that an extra citation
-on a firm&#39;s patents is associated with roughly a 3% bump in market value, and Kogan and
-coauthors put the value of one extra citation, near the median, at somewhere between
-0.1% and 3.2%. <a href="https://doi.org/10.1162/003465399558265">Harhoff, Narin, Scherer, and Vopel
-(1999)</a> estimated that a single citation
-around the median was worth, on average, <strong>more than $1 million</strong>.</p>
-<p>But — and this is the catch — citations explain only a <em>small slice</em> of the variation
-in value. Bessen found that citations &quot;explain little variance&quot; in patent value.
-Fischer and Leidinger, testing indicators against real auction prices, found that
-forward citations and patent-family size predicted value but accounted for only a small
-share of it. The IBM airplane-toilet patent is the cautionary tale: it racked up enough
-forward citations to sit in the <strong>top 20%</strong> of its cohort scientifically, even as its
-owner judged it not worth a renewal fee and let it die. Citations measure something —
-roughly, scientific or technical influence — but that something is not the same as
-private value, and the two can point in opposite directions for any individual patent.</p>
-<p>So citation-weighting blunts exactly the skew it is meant to capture. It pulls the
-worthless-but-cited patents up and leaves some valuable-but-uncited ones down, and it
-still leaves most of the value-variation unexplained. The honest summary is that we
-can see the tail exists far more confidently than we can predict which patents will be
-in it.</p>
+<p>The usual repair is to weight patents by how often later patents cite them, and citations
+do carry information about value. <a href="https://ideas.repec.org/a/rje/randje/v36y20051p16-38.html">Hall, Jaffe, and Trajtenberg
+(2005)</a> compare listed U.S.
+manufacturing firms between 1979 and 1988. With research spending and patent numbers held
+constant, a firm whose patents receive one more citation on average is worth about 3% more.
+Kogan and coauthors find that one more citation, around the median, goes with a patent
+value 0.1% to 3.2% higher, depending on the controls. These are correlations, but they
+point the same way.</p>
+<p>Citations also flatten the tail they are meant to capture. <a href="https://doi.org/10.1162/003465399558265">Harhoff, Narin, Scherer, and
+Vopel (1999)</a> asked U.S. owners to value 192
+patents that had been kept to full term in Germany, and counted the citations to each one&#39;s
+U.S. counterpart. The more valuable ones were cited more, but with &quot;strongly diminishing
+returns.&quot; Their regression predicts about 8 citations for a patent worth $1 million and
+about 14 for one worth $100 million. A hundredfold difference in value becomes less than a
+doubling in citations.</p>
+<p>The link is also loose. In Bessen&#39;s data citations explain less than 6% of the variation in
+value overall, and at most 12% in any technology field. IBM&#39;s lavatory patent has 21
+citations, which puts it in the top 20% for its year. Citations help most at the extreme.
+In the European survey, an estimated 9.1% of the patents in the top 1% by citations are
+also in the top 4% by value, against 3.6% of the patents with no citations. That is two and
+a half times the chance, and it still leaves nine in ten of the most-cited patents outside
+that top group.</p>
+<p>So I am more confident that the tail exists than that anyone can say which patents are in
+it.</p>
 <h2>Objection: isn&#39;t <em>everything</em> skewed?</h2>
-<p>A fair skeptic will say: incomes are skewed, firm sizes are skewed, city sizes are
-skewed — skew is the default for economic variables, so why is this news?</p>
-<p>Two answers. First, the <em>degree</em> is the news. &quot;Skewed&quot; can mean the top 10% earns 30%,
-as with income, or it can mean the top 10% holds 90%, as with patents. The patent case
-is at the extreme end, extreme enough that the ordinary statistical reflexes — report
-a mean, run a regression on the level — actively mislead rather than merely simplify.</p>
-<p>Second, the <em>shape of the tail itself is contested</em>, and the contest matters. Harhoff
-and coauthors found their data fit a lognormal distribution reasonably well. But
-<a href="https://www.sciencedirect.com/science/article/abs/pii/S030440760600217X">Silverberg and Verspagen (2007)</a>,
-applying extreme-value statistics to the very top of the distribution, argued that the
-upper tail is better described by a <strong>Pareto (power-law)</strong> curve — which is <em>heavier</em>
-than lognormal, meaning even more of the action is concentrated in even fewer patents
-than a lognormal would predict. This is not hairsplitting. A sufficiently heavy Pareto
-tail can have an unstable or even ill-defined mean, in which case computing an &quot;average
-patent value&quot; isn&#39;t just misleading, it&#39;s close to meaningless — your estimate of the
-average keeps climbing as your sample gets bigger, because you keep catching new
-monsters in the tail. Whether patent value is &quot;merely&quot; lognormal or genuinely
-power-law is, to me, the most important open question in this whole literature.</p>
-<p>And note which way the remaining measurement errors push. Renewal models can&#39;t see the
-top of the tail, because the renewal fee is trivial next to a blockbuster&#39;s value, so a
-$10,000 patent and a $100-million patent both just &quot;get renewed&quot; and look alike at the
-top. Kogan&#39;s measure covers only public firms. Surveys depend on what inventors are
-willing to say. Each of these errors <em>truncates or compresses the tail</em> — which means
-the true skew is, if anything, <strong>greater</strong> than what any single study measures. The
-evidence we have is a lower bound on how extreme the reality is.</p>
+<p>Incomes, firm sizes, and city sizes are skewed too, so why is this news?</p>
+<p>First, the degree. Even among innovation outcomes, patents stand out. In Scherer and
+Harhoff&#39;s data the top tenth took about 60% of the value among start-ups and initial public
+offerings, and about 50% among new drugs. A count treats every patent as equal, so it goes
+most wrong where the skew is strongest.</p>
+<p>Second, the shape of the tail is contested, and the contest matters. In the five data sets
+rich enough to test, Scherer and Harhoff found that a lognormal curve fits best. That curve
+is skewed, but its tail thins out fast enough to leave a stable average. They also warned
+that at the extreme end it is hard to tell from a Pareto, or power-law, curve, whose tail
+thins out more slowly. <a href="https://doi.org/10.1016/j.jeconom.2006.10.017">Silverberg and Verspagen
+(2007)</a> argue that the tail is fatter than
+lognormal. If it is fat enough, there is no stable average at all. The estimate keeps
+climbing as the sample grows, because you keep catching new giants.</p>
+<p><a href="https://doi.org/10.1016/j.respol.2009.09.014">Bessen (2009)</a> tests this on listed U.S.
+firms between 1979 and 1997. If patents had no stable average value, a firm with many of
+them would be as hard to value as a firm with few. Firms with many turn out to be easier to
+value, and Bessen concludes that patents do have a stable average. The Silverberg and
+Verspagen result, on this reading, concerns the value of inventions, which may behave
+differently.</p>
+<p>Third, the errors. Do they hide even more skew? For stock prices, yes. <a href="https://doi.org/10.1287/orsc.2025.20570">Arora, Belenzon,
+Ferracuti, and Nagar (2026)</a> work through the
+method&#39;s algebra and show that filtering out the noise pulls the best patents toward the
+average and lifts the weakest. The estimates come out less skewed than the values behind
+them. For renewal fees the problem looks smaller. When Bessen checks those estimates against
+stock-market values, they are too low mainly for pharmaceuticals. In the European survey,
+the value question was put separately to an inventor and a manager for 354 French patents.
+The answers mostly agreed, with the inventors a little higher. So the truth may be more
+skewed than these numbers, but that has been shown for one method, not for all.</p>
 <h2>What this changes</h2>
-<p>Let me flag that the following is more a reading of the evidence than a finding in it.</p>
-<p>If value lives in the tail, then the most consequential mistake an innovation
-policymaker or an R&amp;D manager can make is to judge a program by its hit rate. Scherer
-and Harhoff drew exactly this moral a quarter-century ago: programs that produce &quot;many
-economic failures&quot; should not be judged failures, because in a skew world the failures
-are the price of admission to the tail. You buy a lot of lottery tickets to hold one
-jackpot, and the discarded tickets are not waste — they are the cost of the jackpot.
-Their more unsettling point: the skew is so severe that <strong>you cannot diversify the
-residual risk away</strong>, even across a large portfolio of projects. With ordinary risks,
-a hundred independent bets average out to near-certainty. With these risks, a hundred
-bets still leaves you hostage to whether any one of them hits.</p>
-<p>That reframes a number of debates. It is part of why &quot;picking winners&quot; is so hard and
-why funders who can tolerate a long string of failures — and resist the temptation to
-cut a program after a barren stretch — may systematically outperform those who can&#39;t.
-It cautions against management dashboards that reward patent counts, and against
-evaluations that penalize a research unit for a few quiet years. And it means that the
-social and private payoff to innovation policy will, like the underlying inventions, be
-dominated by a few cases — so the right evaluation horizon is long, and the right
-denominator is &quot;did we enable any tail events,&quot; not &quot;what was our average return per
-dollar.&quot;</p>
+<p>What follows is more my reading of the evidence than a finding in it.</p>
+<p>If value sits in the tail, judging a program by its hit rate is a mistake. Scherer and
+Harhoff drew that conclusion a quarter-century ago. Technology programs should not be marked
+down for &quot;numerous economic failures,&quot; they argue, and the weight should go to &quot;the
+relatively few big successes.&quot;</p>
+<p>Their second point is less comfortable. Spreading your bets helps less than you would hope.
+They simulate the drug industry&#39;s yearly earnings by drawing at random from the returns to
+98 new drugs. Merge the whole industry into one firm, and earnings still typically swing by
+about 8% from year to year through luck alone. For a firm a tenth that size the swing is
+about 25%. A few quiet years say little about how good a research unit is.</p>
+<p>That argues for patience, and against dashboards that reward patent counts. It does not
+show that patient funders do better, which none of these papers tests. Nor does it show that
+the gains to society are as skewed as the gains to owners. Scherer and Harhoff call the
+evidence for that &quot;fragmentary.&quot;</p>
 <h2>Bottom line</h2>
-<p>The private value of patents is about as right-skewed as economic quantities get. A
-small fraction of patents — on the order of the top 10% — accounts for the large
-majority of total value, often 80% to more than 90% of it; the median patent is worth
-a few thousand to a few million dollars while the top is worth hundreds of times more;
-and the most common patent is worth almost nothing. I hold this with high confidence,
-because four methods that fail in different ways all agree, and because their errors
-mostly run toward <em>understating</em> the skew. The practical corollary — that patent counts
-and average values are poor descriptions of inventive output, and worse targets for
-policy or strategy — follows directly and I&#39;d defend it nearly as strongly.</p>
-<p>What I would <em>not</em> claim is a precise number for &quot;the value of the average patent.&quot;
-That number is real only to the extent the tail is well-behaved, and the tail may not
-be. The level is uncertain; the shape is not.</p>
+<p>The private value of patents is heavily skewed. Among patents kept for their full term, and
+among university licenses, the best tenth holds 81% to 93% of the value. In every large
+study here, the typical patent is worth between about a tenth and two-fifths of the
+average, though the gap varies by field. I hold this with high confidence, mainly on the
+renewal, survey, and royalty evidence. The stock-price figures agree, though much of their
+spread is firm size, and the auctions show a milder version. It follows that patent counts
+and averages are poor descriptions of what a firm has invented, and I would defend that
+nearly as strongly.</p>
+<p>What I would not offer is a number for &quot;the value of a patent.&quot; The shape is much better
+known than the level.</p>
 <h2>What we don&#39;t know</h2>
 <ul>
-<li><strong>How heavy is the tail, really?</strong> Lognormal or Pareto? The answer decides whether an
-&quot;average patent value&quot; is a merely-fragile statistic or a meaningless one, and the
-literature hasn&#39;t settled it.</li>
-<li><strong>Can we spot the tail in advance?</strong> Citations correlate with value but explain little
-of it, and may relate to value non-monotonically. We can confidently say the tail
-exists; we are much worse at saying which patents are in it before the market votes.
-(That is its own question, and a humbling one for anyone promising to &quot;fund the best.&quot;)</li>
-<li><strong>Does the skew of the private value match the skew of the <em>social</em> value?</strong> A patent&#39;s
-value to its owner and its value to society are not the same thing, and a blockbuster
-by one measure can be modest by the other. Whether the tails line up is largely open.</li>
-<li><strong>Is the skew getting more or less extreme over time?</strong> With value data now spanning
-nearly a century, this is answerable, and worth answering.</li>
+<li><strong>How heavy is the tail?</strong> If it is lognormal, an average is fragile but real. If it is
+fat enough, there is no average to estimate. For patents, the one direct test I found
+favors an average. For inventions, the question is open.</li>
+<li><strong>Can we spot the tail in advance?</strong> Citations arrive years later and explain little.
+Nothing here says which new patent will be the one that matters.</li>
+<li><strong>Is the value to society as skewed as the value to owners?</strong> A patent can be a
+blockbuster on one measure and modest on the other. Whether the two tails line up is
+largely open.</li>
+<li><strong>Which fields are the most skewed?</strong> Chemicals come out at the top in the U.S. renewal
+data and near the bottom in the French.</li>
 </ul>
 <h2>Related reading</h2>
 <ul>
-<li><a href="novelty-high-variance-bet.html">Novelty is a high-variance bet</a> — the same tail
-logic one level up: original inventions don&#39;t just have higher average impact, they
-have far higher <em>variance</em> of impact.</li>
-<li><a href="private-vs-social-value-of-innovation.html">The money an invention makes is a loose guide to the good it does</a>
-— this post is about the shape of <em>private</em> value; that one is about the wedge between
+<li><a href="measuring-patent-value.html">We can measure what patents are worth in bulk, but not one at a
+time</a> — why these methods disagree about the level, and
+about which patent is valuable.</li>
+<li><a href="novelty-high-variance-bet.html">Novelty is a high-variance bet — at least in patents</a> —
+the same tail logic one step earlier: more novel inventions are not better on average,
+but they vary far more.</li>
+<li><a href="private-vs-social-value-of-innovation.html">The money an invention makes is probably a loose guide to the good it
+does</a>
+— this post is about the shape of <em>private</em> value; that one is about the gap between
 private and social value.</li>
-<li><a href="pick-winners-by-spillovers.html">Pick research winners by their spillovers</a> — what to
-do about a skew world if you must allocate R&amp;D money.</li>
-<li><a href="disruption-decline-real-or-artifact.html">Science is getting less disruptive — but not by 90%</a>
+<li><a href="pick-winners-by-spillovers.html">Pick research winners by their spillovers: fields, not
+firms</a> — what to do in a skewed world if you must
+allocate research money.</li>
+<li><a href="disruption-decline-real-or-artifact.html">Science may be getting less disruptive — but forget the
+90%</a>
 — another case where the measure you choose changes the picture of innovation.</li>
 </ul>
 <hr>
