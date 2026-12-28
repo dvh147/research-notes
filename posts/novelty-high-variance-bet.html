@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Novelty is a high-variance bet — at least in patents</title>
-<meta name="description" content="Inventions built from more novel knowledge combinations don't earn higher impact on average -- if anything slightly lower -- but they have much higher variance, fattening both the breakthrough tail and the failure tail. The pattern is well documented in patents; in science it rests on a novelty measure that two validation studies question, and in biotechnology it does not hold at all.">
+<title>Novelty is a high-variance bet — though not in every field</title>
+<meta name="description" content="Novel combinations of knowledge bring more extreme hits and a wider spread of impact, but not a dependably better or worse average: in patents as a whole the average is slightly lower once like is compared with like, in science it is higher. More failures are documented for the most novel papers in science, not for patents, and in biotechnology patents novelty goes with fewer.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -16,24 +16,23 @@
 <main>
 <article class="post"><a class="back" href="../index.html">&larr; all notes</a>
 <p class="meta"><time>2026-06-02</time> &middot; 20 min read &middot; <span class="tag">economics of innovation</span> <span class="tag">science of science</span></p>
-<aside class="status checked"><p><strong>Checked</strong> on 28 July 2026 against the full texts of the papers it cites, as far as they could be obtained. <strong>What changed:</strong> The claim is well supported for patents but weaker for science than first stated, and a sentence saying that quality was held constant was wrong.</p><p><strong>Disclosure.</strong> Dennis Verhoeven, who runs this site, is a co-author of Verhoeven, Bakker &amp; Veugelers (2016), cited in this note.</p></aside>
+<aside class="status checked"><p><strong>Checked</strong> on 28 December 2026 against the full text of all 12 papers it cites. On 28 December 2026 a second AI agent, which had not written the note and could not see the first check, went looking for errors; what it found is corrected here. <strong>What changed:</strong> The post used to say that novel papers are not cited more on average. They are, and so are novel biotechnology patents, so the claim is now about the spread and the extreme hits. More failures are documented in science but not in patents, and the doubts about how novelty is measured reach the patent evidence too.</p><p><strong>Disclosure.</strong> Dennis Verhoeven, who runs this site, is a co-author of Verhoeven, Bakker &amp; Veugelers (2016), cited in this note.</p></aside>
 <p>&quot;Be original.&quot; &quot;Think different.&quot; &quot;Disrupt.&quot; The advice we give inventors,
 scientists, and founders is relentlessly pro-novelty, and it comes with an implied
 promise: novel work is <em>better</em> work. Combine ideas no one has combined before and
 you&#39;ll produce something more useful, more cited, more valuable.</p>
-<p>It&#39;s a lovely theory. The trouble is that when economists go and measure it — across
-millions of patents, over decades — the promise mostly doesn&#39;t show up. Novel inventions
-are not, on average, more impactful than conventional ones. If anything they&#39;re a touch
-<em>less</em> so.</p>
-<p>What novelty changes is not the average. It&#39;s the <strong>spread</strong>. Reach for an unusual
-combination of ideas and you widen the range of what can happen: a home run becomes more
-likely <em>and</em> so does a strikeout. So &quot;be novel&quot; is not advice to raise your expected
-payoff. It&#39;s advice to <strong>buy a riskier lottery ticket</strong> — perfectly sensible for the
-right person in the right situation, but a risk choice rather than a free lunch, and
-treating it as a free lunch leads funders, managers, and inventors astray.</p>
-<p>That&#39;s the claim. It holds up well for patents, less well than I first thought for science,
-and in one field somebody measured it properly and found the opposite. Let me build it up,
-then take it apart.</p>
+<p>It&#39;s a lovely theory, and when economists go and measure it, the promise comes back half
+kept. Across millions of patents, novel inventions are cited slightly <em>less</em> than
+conventional ones once like is compared with like. In science they are cited more, and in
+biotechnology too. There is no dependable gain in the average.</p>
+<p>What novelty changes more dependably is the <strong>spread</strong>. Reach for an unusual combination of
+ideas and you widen the range of what can happen. The home run becomes more likely; in some
+settings, though not in all, so does the strikeout. So &quot;be novel&quot; is not simply advice to
+raise your expected payoff. It&#39;s mostly advice to <strong>buy a riskier lottery ticket</strong> —
+sensible for the right person in the right situation, but a risk choice rather than a free
+lunch.</p>
+<p>Let me build that claim up, then take it apart: there is one field where it fails outright,
+and the yardsticks for novelty are themselves in dispute.</p>
 <h2>Invention is recombination — and recombination is a search in the dark</h2>
 <p>Start with where the variance comes from. The dominant model of invention, going back to
 Schumpeter, treats a new invention as a <strong>recombination</strong> of existing components: the
@@ -43,65 +42,64 @@ combinations looking for ones that work.</p>
 <p>The intuition follows. Recombine components you know well, in ways already tried, and you
 can predict the result: fine, incremental, unsurprising. Reach for components you&#39;ve never
 used, or a pairing nobody has attempted, and you genuinely don&#39;t know what you&#39;ll get. You
-might find a new peak. You might fall off a cliff. <strong>Unfamiliarity doesn&#39;t bias the result
-up or down so much as it makes the result unpredictable.</strong></p>
+might find a new peak. You might fall off a cliff. <strong>On this view, unfamiliarity doesn&#39;t
+push the result up or down so much as make it unpredictable.</strong></p>
 <p>Lee Fleming put numbers on this in a foundational 2001 study in <em>Management Science</em>,
-<a href="https://doi.org/10.1287/mnsc.47.1.117.10671">&quot;Recombinant uncertainty in technological search&quot;</a>.
-His method is the reason the paper matters. Take every US patent granted in two
-randomly chosen months — May and June 1990, 17,264 of them — and treat the patent
-office&#39;s subclasses as the &quot;components&quot; an invention is assembled from. Then fit a count
-model of forward citations in which the covariates are allowed to move not only the
-predicted number of citations but the <strong>dispersion parameter</strong> governing how far actual
-citations scatter around that prediction. Before Fleming, that scatter was a statistical
-nuisance to be absorbed. He made it an outcome. As he puts it, &quot;we should think of
-varying variance as an opportunity instead of a nuisance.&quot;</p>
-<p>The finding: patents built from combinations of components that had never been combined
-before are <strong>less cited on average, and at the same time more variable</strong>. Novelty, in
-his words, &quot;implies an increase in the variability that can result in both failure and
-breakthrough.&quot;</p>
-<p>Two things about what that design can show. It compares patents from a single two-month
-cohort with controls and no natural experiment — Fleming is explicit that he &quot;cannot
-convincingly reject the alternative argument that the results merely reflect the normal
-life-cycle progression.&quot; And a dispersion parameter is <em>blind to asymmetry</em>: it says
-outcomes scatter more widely, not whether the extra spread went into the breakthrough
-tail, the failure tail, or both. The step from &quot;more variable&quot; to &quot;more likely to break
-through&quot; is an interpretation, and later work had to go and check it.</p>
-<p>A toy example makes the shape concrete. Say a <strong>conventional</strong> invention almost always
-earns between 8 and 12 citations, averaging 10, while a <strong>novel</strong> one averages 9 — slightly
-lower — but one in twenty earns 150 and one in three earns nothing. Make a hundred of each:
-the conventional hundred cluster around 10, no disasters and no moonshots; the novel hundred
-hold more zeros <em>and</em> more triple-digit hits. Compare only the averages and you conclude
-novelty is mildly bad — missing that every breakthrough and every flameout is in the novel
-pile.</p>
-<h2>Novelty fattens the tails, and thins the middle</h2>
-<p>Fleming&#39;s result has been extended to the whole patent population with better measures of
-novelty, most directly by
-<a href="https://doi.org/10.1016/j.respol.2015.11.010">Verhoeven, Bakker &amp; Veugelers (2016)</a> in
-<em>Research Policy</em>. They build &quot;ex ante&quot; novelty flags — computable <em>from the patent
-document at filing</em>, before you know how it did — for 5.3 million patent families filed
-at the European, US and international offices between 1980 and 2011. A patent is novel
-<strong>in recombination</strong> if it joins two technology classes never previously joined, and
-novel <strong>in knowledge origins</strong> if it cites a technology class or a scientific field its
-own class had never cited before. Crucially, they validate the flags <em>outside</em> the patent
-system, against R&amp;D 100 award winners and against applications the European Patent Office
-refused specifically for lack of novelty — the closest thing to a falsification test this
-literature contains. For the impact analysis they cut to families filed up to 2003, so
-every patent has a full seven-year citation window, and run Fleming&#39;s mean-and-dispersion
-model on them.</p>
-<p>The result needs care, because it is the most misquotable finding in this literature.
-<strong>Unconditionally, novel patents get more citations, not fewer.</strong> The negative sign appears
-only once you control for how many combinations a patent makes and its technology field —
-and then novelty in recombination lowers expected citations and raises dispersion, as does
-novelty in technological origins. Two wrinkles cut against the simple story. Novelty in
-<em>scientific</em> origins pushes the mean <em>up</em>. And the rare patents novel on all three
-dimensions at once — 0.3% of the population — are the only group getting <strong>both</strong> a higher
-mean and a higher dispersion. They escape the trade-off rather than embodying it, and carry
-more than double the odds of landing as a five-standard-deviation citation outlier, the kind
-of runaway hit that defines a technological generation.</p>
-<p>Picture the two impact distributions side by side. What a dispersion result implies —
-and this is an illustration of the implication, not a histogram anyone plotted — is that
-novelty doesn&#39;t slide the conventional curve to the right; it stretches it outward in
-both directions and hollows out the middle:</p>
+<a href="https://doi.org/10.1287/mnsc.47.1.117.10671">&quot;Recombinant uncertainty in technological
+search&quot;</a>. Take every US patent granted in two
+randomly chosen months — May and June 1990, 17,264 of them — and treat the patent office&#39;s
+subclasses as the &quot;components&quot; an invention is assembled from. Score each patent by how
+often, and how recently, exactly the same set of subclasses had been used before. Then fit a
+count model of forward citations in which that score can move not only the predicted number
+of citations but the <strong>dispersion parameter</strong> governing how far actual citations scatter
+around that prediction. The scatter is usually a statistical nuisance; Fleming made it an
+outcome.</p>
+<p>The finding: the less familiar the combination, the <strong>fewer citations a patent gets on
+average, and the more its citations scatter around that average</strong>. That fits the paper&#39;s
+argument that trying new things &quot;implies an increase in the variability that can result in
+both failure and breakthrough,&quot; with two qualifications. For a typical patent the effect is
+small: at the average familiarity score the variance is 2.2% lower than for a combination
+never used before, though for the most familiar combinations the gap reaches 64%. And it
+holds for new <em>combinations</em> only. For the components themselves the result ran against the
+paper&#39;s own prediction: very familiar ones went with more scatter, not less.</p>
+<p>The design compares patents from a single two-month cohort, with controls and no natural
+experiment. Fleming concedes that the lower average may simply reflect the stage a
+technology has reached in its life cycle, but adds that this reservation does not touch the
+result on scatter. And a dispersion parameter is <em>blind to asymmetry</em>: it says outcomes
+scatter more widely, not whether the extra spread went into the breakthrough tail, the
+failure tail, or both.</p>
+<p>A toy example, much exaggerated, makes the shape concrete. Say a <strong>conventional</strong> invention
+almost always earns between 8 and 12 citations, averaging 10, while a <strong>novel</strong> one averages
+9 — slightly lower — but one in twenty earns 150 and one in three earns nothing. Compare
+only the averages and you conclude novelty is mildly bad — missing that every breakthrough
+and every flameout is in the novel pile.</p>
+<h2>In patents: a wider spread and more extreme hits</h2>
+<p><a href="https://doi.org/10.1016/j.respol.2015.11.010">Verhoeven, Bakker &amp; Veugelers (2016)</a> take
+the question to far more patents, with a different measure of novelty. They build &quot;ex ante&quot;
+flags — computable <em>from the patent document at filing</em>, before you know how it did — for
+5.3 million patent families filed at the European, US and international offices between 1980
+and 2011. A patent is novel <strong>in recombination</strong> if it joins two technology classes never
+previously joined, and novel <strong>in knowledge origins</strong> if it cites a technology class or a
+scientific field its own class had never cited before. Two checks support the flags: patents
+behind R&amp;D 100 awards score on them more often, and applications the European Patent Office
+refused for lacking novelty or an inventive step score less often. The authors call these
+checks informative, not conclusive. For the impact analysis they cut to families filed up to
+2003, so every patent has a full seven-year citation window, and run Fleming&#39;s
+mean-and-dispersion model on them.</p>
+<p><strong>In the raw data, novel patents get more citations, not fewer.</strong> The negative sign appears
+only in regressions that compare patents of the same field, year, filing offices, family
+size and number of combinations. There, novelty in recombination goes with about 9% fewer
+citations and 10% more dispersion, and novelty in technological origins with 12% fewer and
+4% more. Novelty in <em>scientific</em> origins, on its own, also goes with slightly fewer
+citations, and with no extra dispersion. Only the rare patent that is novel on all three
+dimensions at once — 0.3% of the population — has <strong>both</strong> a higher mean and a higher
+dispersion: it escapes the trade-off rather than embodying it.</p>
+<p>The odds of a runaway hit, a citation count at least five standard deviations above the norm
+for its class and year, are about a third to a half higher for each kind of novelty and 132%
+higher for patents novel on all three dimensions. The study does not look at the other tail,
+the patents nobody cites.</p>
+<p>The slogan version — an illustration, not a histogram anyone plotted — is that novelty
+stretches the conventional curve outward in both directions and hollows out the middle:</p>
 <pre><code>        impact (forward citations) -&gt;
         zero    low     middle      high    extreme
 CONVENTIONAL
@@ -112,207 +110,274 @@ NOVEL
         #######  #####   ####        #####   #####
         ^ more duds            thinner middle    ^ fatter breakthrough tail
 </code></pre>
-<p>Same area under each — but the novel batch has migrated <em>out of the safe middle and into
-both tails</em>.</p>
+<p>For patents as a whole, the right-hand side of that picture has been measured. The left-hand
+side is inferred from the dispersion parameter, which cannot tell the two tails apart.</p>
 <h2>Does the same pattern show up in science?</h2>
-<p>If this were just a quirk of patents, I&#39;d be less confident. The natural place to look is
-scientific papers — and this is where I have had to walk my confidence back.</p>
-<p><a href="https://doi.org/10.1016/j.respol.2017.06.006">Wang, Veugelers &amp; Stephan (2017)</a>, again
-in <em>Research Policy</em>, flag a paper as novel if it makes a first-time-ever pairing of two
-journals in its reference list, weighted by how distant those journals&#39; citation
-neighbourhoods already were. They apply it to every Web of Science research article
-published in 2001 that cites at least two indexed journals — 661,643 papers — and follow
-them for fifteen years. Novelty does <strong>not</strong> raise a paper&#39;s average citations, but it
-raises the dispersion: citation dispersion is about 18% higher for the top 1% most novel
-papers, and <em>both</em> tails thicken. Relative to the middle 80%, the highly novel have about
-18% higher odds of landing in the top 10% of citations <strong>and</strong> about 15% higher odds of
-landing in the bottom 10%. Over fifteen years they have roughly 57% higher odds of
+<p>In scientific papers the spread widens too, but the average goes <em>up</em> with it.</p>
+<p><a href="https://doi.org/10.1016/j.respol.2017.06.006">Wang, Veugelers &amp; Stephan (2017)</a> flag a
+paper as novel if it makes a first-time-ever pairing of two journals in its reference list,
+weighted by how distant those journals&#39; citation neighbourhoods already were. (The pairing
+must also be used again within three years, so combinations that nobody picked up don&#39;t
+count.) They apply it to every Web of Science research article published in 2001 that cites
+at least two indexed journals — 661,643 papers — and follow them for fifteen years. Compared
+with papers of the same field, reference count and team size that make no new pairing, the
+most novel 1% collect about 16% more citations on average, and their citations are about 18%
+more dispersed. <em>Both</em> tails thicken: relative to the middle 80%, their odds of landing in
+the top 10% are about 18% higher <strong>and</strong> their odds of landing in the bottom 10% about 15%
+higher. In plain shares that is a modest shift: by my arithmetic, a little over 11% of them
+end up in each tail instead of 10%. The far end moves most, with roughly 57% higher odds of
 becoming a top-1% &quot;big hit.&quot;</p>
-<p>Two further findings matter. The upside is <strong>delayed</strong>: highly novel papers are <em>less</em>
-likely to be top-cited at windows under three years and only pull ahead from about year
-four. And they appear in journals with roughly 17% lower impact factor — <em>conditional on</em>
-field, reference count, authorship and international collaboration. I said in the first
-version of this post that this held &quot;quality constant.&quot; It does not: the authors bring in
-no quality proxy at all and concede they &quot;cannot completely rule out the possible link
-between novelty and quality.&quot; Unconditionally the relationship even reverses — novel papers
-appear in <em>higher</em>-impact-factor journals, and only the controls flip the sign.</p>
-<p>There&#39;s a complementary and rather beautiful result from
-<a href="https://doi.org/10.1126/science.1240474">Uzzi, Mukherjee, Stringer &amp; Jones (2013)</a>,
-who analyzed 17.9 million papers. Their trick is a null model: shuffle every citation link
-in the Web of Science at random, holding each paper&#39;s reference count and each journal&#39;s
-citation total fixed, then ask how much more often two journals actually appear together
-than the shuffled network predicts. Pairs that beat chance are &quot;conventional&quot;; pairs that
-fall short are &quot;atypical.&quot; The papers most likely to be hits were <em>not</em> the wildly
-unconventional ones. They were papers with a <strong>highly conventional core plus a tail of
-atypical combinations</strong> — mostly familiar ground, with one or two unusual leaps. Those hit
-the top 5% of citations 9.1 times per 100, against 5.8 for papers with the same
-conventional core and no atypical tail; papers novel <em>without</em> a conventional anchor
-managed 5.3.</p>
-<p>One thing Uzzi et al. do not do, which I previously implied they did: they never measure
-the downside. They report the probability of a top-5% or top-1% hit and stop. Whether
-atypical combinations also raise the chance a paper goes uncited is simply not in the
-paper. It is evidence about the <em>upside</em> recipe, not about variance.</p>
+<p>Two limits matter. The extra spread belongs to the most novel 1% only: moderately novel papers
+are cited slightly more, are no more dispersed, and are <em>less</em> likely to end up at the bottom.
+And it holds in the hard sciences and engineering but not reliably in the social sciences or
+the humanities, which the database covers thinly.</p>
+<p>The upside is also <strong>delayed</strong>: highly novel papers are <em>less</em> likely to be top-cited at
+windows under three years and only pull ahead from about year four. And they appear in
+journals with roughly 17% lower impact factor — <em>conditional on</em> field, reference count,
+authorship and international collaboration. Without those controls the sign flips, and novel
+papers appear in <em>higher</em>-impact-factor journals. None of this holds quality constant: the
+authors concede they &quot;cannot completely rule out the possible link between novelty and
+quality.&quot;</p>
+<p>A second study finds the same shape with an unrelated yardstick. <a href="https://doi.org/10.1177/0003122415601618">Foster, Rzhetsky &amp; Evans
+(2015)</a> read novelty off the chemicals mentioned
+in 6.5 million biomedical abstracts: does a paper bring in a new chemical, link two that
+were never linked before, or repeat a known link? The rarer strategies are cited more on
+average <em>and</em> with a larger standard deviation, though these are averages by strategy and
+year, not paper-by-paper comparisons. The authors conclude that risky papers are ignored
+more often and take off more often.</p>
+<p>There&#39;s a complementary and rather beautiful result from <a href="https://doi.org/10.1126/science.1240474">Uzzi, Mukherjee, Stringer &amp; Jones
+(2013)</a>, who analyzed 17.9 million papers. Their
+trick is a null model: shuffle every citation link in the Web of Science at random, holding
+each paper&#39;s reference count and each journal&#39;s citation total fixed, then ask how much more
+often two journals actually appear together than the shuffled network predicts. Pairs that
+beat chance are &quot;conventional&quot;; pairs that fall short are &quot;atypical.&quot; The likeliest hits
+were <em>not</em> the wildly unconventional papers but those with a <strong>highly conventional core plus
+a tail of atypical combinations</strong> — mostly familiar ground, with one or two unusual leaps.
+Those hit the top 5% of citations 9.1 times per 100, against 5.8 for papers with the same
+conventional core and no atypical tail. An atypical tail <em>without</em> a conventional core
+managed 5.3, and papers with neither 2.05.</p>
+<p>Uzzi et al. report the probability of a hit and stop; whether atypical combinations also
+raise the chance of going uncited is not in the paper. It is evidence about the <em>upside</em>
+recipe, not about variance.</p>
 <h2>A natural experiment in risk-taking</h2>
-<p>Everything above is correlational. Novel things turn out to be more variable — but
-correlation invites the worry that some third factor, ambitious inventors say, drives both
-novelty and variance. The closest thing to a clean test comes from
-<a href="https://doi.org/10.1002/smj.2155">Conti (2014)</a> in the <em>Strategic Management Journal</em>.</p>
-<p>The design is two experiments, not one. American states differ in how strictly they enforce
-<strong>non-compete agreements</strong>, and two of them changed abruptly in opposite directions: in June
-1994 the Texas Supreme Court made non-competes substantially <em>harder</em> to enforce, and in May
-1996 the Florida legislature made them <em>easier</em>. Conti takes 337,054 patents filed by public
-companies between 1990 and 2000, assigns each to the state where its first inventor lives,
-and asks what happened in Texas after 1994 and in Florida after 1996 relative to every other
-state. The mechanism is asymmetric leakage: a departing researcher carries away the upside
-of a successful project but none of the downside of a failed one, so weak enforcement taxes
-high-variance projects specifically.</p>
-<p>He measures three things on the same patents: whether it lands in the top 5% of citations,
-whether it receives <em>no</em> citations, and whether it opens a technology class the firm hasn&#39;t
-patented in for five years. In Florida, where enforcement tightened, all three rose. In
-Texas, where it loosened, all three fell. That mirrored pattern is the identification
-argument in one line, and the fact that breakthroughs and dead ends moved <em>together</em> is
-what licenses reading it as riskiness rather than as productivity.</p>
-<p>I called this &quot;variance, caused&quot; the first time round. Having read the paper, I&#39;d soften
-that. Each experiment has a single treated state; parallel trends is asserted in a sentence
-rather than plotted; &quot;failure&quot; means a <em>granted</em> patent with zero citations, so the projects
-a manager would actually call failures never enter the data; and the cross-sectional version
-— strict states against lax states, rather than before against after — finds nothing at all.
-The paper also reports only raw logit coefficients, never marginal effects, so there is no
-honest way to tell you how large the effect is in percentage points. Call it good
-directional evidence that an institutional nudge toward risk moves both tails at once.</p>
+<p>Everything above is correlational: some third factor, say ambitious inventors, could drive
+both the novelty and the spread. No study here hands out novelty at random. The nearest
+thing is one step removed, a test of what firms do when given a reason to take risks: <a href="https://doi.org/10.1002/smj.2155">Conti
+(2014)</a>.</p>
+<p>American states differ in how strictly they enforce <strong>non-compete agreements</strong>, and two of
+them changed abruptly in opposite directions: in June 1994 the Texas Supreme Court made
+non-competes <em>harder</em> to enforce, and in May 1996 the Florida legislature made them
+<em>easier</em>. Conti takes 337,054 patents filed by public companies between 1990 and 2000,
+assigns each to the state where its first inventor lives, and asks what happened in Texas
+after 1994 and in Florida after 1996 relative to every other state. The mechanism is
+asymmetric leakage: a departing researcher carries away the upside of a successful project
+but none of the downside of a failed one, so weak enforcement taxes high-variance projects
+specifically.</p>
+<p>The paper measures three things on the same patents: whether it lands in the top 5% of
+citations, whether it receives <em>no</em> citations, and whether it opens a technology class the
+firm hasn&#39;t patented in for five years. In Florida, where enforcement tightened, all three
+rose. In Texas, where it loosened, all three fell. That mirrored pattern is the
+identification argument, and the fact that breakthroughs and dead ends moved <em>together</em> is
+what licenses reading it as riskiness rather than productivity. By my arithmetic from the
+paper&#39;s coefficients and sample averages, Florida&#39;s change added about 1 percentage point to
+the share of top-cited patents and 4 to 5 points to the share never cited; Texas&#39;s took away
+about 1.5 and 3. The failure tail moved more.</p>
+<p>I wouldn&#39;t lean on it too hard. Each experiment has a single treated state; parallel trends is
+asserted in a sentence rather than plotted; &quot;failure&quot; means a <em>granted</em> patent with zero
+citations, so the projects a manager would actually call failures never enter the data; the
+effect fades over the following years; and the cross-sectional version — strict states against
+lax states, rather than before against after — finds nothing at all. Call it good directional
+evidence that an institutional nudge toward risk moves both tails at once. Whether novelty
+itself does so is a question it doesn&#39;t ask.</p>
 <h2>The bet is partly riggable</h2>
-<p>If the story stopped here it would be a little fatalistic: novelty is a coin flip with a
-fat tail, take it or leave it. But the most interesting work is about how to <strong>tilt the
-odds</strong> — how to keep the breakthrough tail while trimming the failure tail.</p>
-<p><strong>The two tails aren&#39;t welded together.</strong> Fleming&#39;s dispersion parameter, remember, cannot
-see the two tails separately. <a href="https://doi.org/10.1287/mnsc.1090.1072">Singh &amp; Fleming (2010)</a>
-looked at them one at a time — that is the whole point of the paper. They cut two separate
-indicators from the citation distribution of 509,840 US patents, top 5% and exactly zero,
-model each with its own logit, then trace the full distribution with quantile regressions to
-show the effect is more than a mean shift. Team-invented patents are about 28% more likely
-than lone-inventor patents to be a breakthrough <em>and</em> about 9% less likely to be a complete
-dud. Patents assigned to an organization do better at both ends too — though that second
-half is fragile, disappearing once you stop counting citations from the assignee&#39;s own
-later patents.</p>
-<p>The mechanism is the part I got backwards. The intuitive story is that diverse experience
-opens up recombinant possibilities (fattening the top) while more eyes catch dead ends
-(trimming the bottom). The paper finds the reverse: the diversity of the inventors&#39; past
-technology classes does relatively more work at the <em>failure</em> end, their external
-collaboration network more at the <em>breakthrough</em> end. As the authors put it, this calls
-&quot;into question the common argument that diversity leads to breakthroughs by enabling wider
-recombinant search.&quot; Diversity is more filter than generator.</p>
-<p><strong>In biotechnology, the whole framing fails.</strong> This is the sharpest counter-evidence I have,
-and I under-reported it. <a href="https://doi.org/10.1093/icc/dtu029">Arts &amp; Veugelers (2015)</a> take
-84,119 US biotechnology patents filed 1976–2001 and do what Fleming&#39;s method could not:
-measure the breakthrough rate, the average citation count and the outright failure rate
-<em>separately</em>, instead of inferring the tails from a variance parameter. Patents with at
-least one never-before-seen pair of subclasses are breakthroughs 2.2% of the time against
-0.9% for the rest — and their share of zero-citation failures <em>falls</em>, from 40% to 31%.
-Higher mean, fatter right tail, thinner left tail. The authors put it flatly: &quot;The biotech
-data therefore do not support the increasing variance effect but a mean shifting effect.&quot;</p>
-<p>Their familiarity result, which I previously made the headline, is subtler than I had it.
-Reusing components you know well does nothing on its own — statistically zero once the
-interaction is included — and pays only insofar as those familiar components get put into
-unprecedented pairings. That rhymes nicely with the Uzzi recipe. But the reason biotech is
-a problem for my claim isn&#39;t the familiarity interaction; it&#39;s that where someone measured
-all three quantities directly, novelty shifted the distribution up instead of widening it.</p>
+<p>The most interesting work is about how to <strong>tilt the odds</strong> — how to keep the breakthrough
+tail while trimming the failure tail.</p>
+<p><strong>The two tails aren&#39;t welded together.</strong> <a href="https://doi.org/10.1287/mnsc.1090.1072">Singh &amp; Fleming
+(2010)</a> look at them one at a time: across 509,840
+US patents, they model the chance of landing in the top 5% and the chance of never being
+cited separately, then trace the full distribution with quantile regressions to show the
+effect is more than a mean shift. Team-invented patents are about 28% more likely than
+lone-inventor patents to be a breakthrough <em>and</em> about 9% less likely to be a complete dud.
+Patents assigned to an organization do better at both ends too, though their lower failure
+rate disappears once you stop counting citations from the assignee&#39;s own later patents.</p>
+<p>You might expect diverse experience to open up recombinant possibilities (fattening the top)
+and more eyes to catch dead ends (trimming the bottom). In the data, the diversity of the
+inventors&#39; past technology classes does relatively more work at the <em>failure</em> end, their
+external collaboration network more at the <em>breakthrough</em> end. As the authors put it, this
+calls &quot;into question the common argument that diversity leads to breakthroughs by enabling
+wider recombinant search.&quot; Diversity is more filter than generator.</p>
+<p><strong>In biotechnology, the whole framing fails.</strong> <a href="https://doi.org/10.1093/icc/dtu029">Arts &amp; Veugelers
+(2015)</a> take 84,119 US biotechnology patents filed
+1976–2001 and do what Fleming&#39;s method could not: measure the breakthrough rate, the average
+citation count and the outright failure rate <em>separately</em>, instead of inferring the tails
+from a variance parameter. Patents with at least one never-before-seen pair of subclasses
+are breakthroughs 2.2% of the time against 0.9% for the rest — and their share of
+zero-citation failures <em>falls</em>, from 40% to 31%. Higher mean, fatter right tail, thinner
+left tail. The authors put it flatly: &quot;The biotech data therefore do not support the
+increasing variance effect but a mean shifting effect.&quot;</p>
+<p>Reusing components you know well does nothing on its own there; it pays only when those
+familiar components get put into unprecedented pairings. That rhymes nicely with the Uzzi
+recipe. But the yardstick differs too. This study looks for new pairs among fine-grained
+subclasses and counts 48% of its patents as novel; the recombination flag in Verhoeven et
+al. picks out about 7% of patents that combine classes. Novelty that common may simply not
+be much of a gamble.</p>
 <p><strong>You can hire down the downside.</strong> <a href="https://doi.org/10.1287/orsc.2018.1216">Arts &amp; Fleming (2018)</a>
-followed 396,336 inventors across 2.7 million patents, comparing each inventor <em>against
-himself at the same firm</em> on the patents where he enters a technology class he has never
-patented in. Novelty goes up about 7%; average value goes down 1–3%. The bet again. When
-the field-switching novice <strong>collaborates with someone who has patented in that field</strong>,
-the value penalty is more than erased (+8% on citations); leaning on the <strong>scientific
-literature</strong> does about three-quarters as much (+6%).</p>
-<p>They then push on causality with an accident: the 1985 Michigan Antitrust Reform Act, which
+followed 396,336 inventors through 2.7 million patent-inventor pairs, comparing each inventor&#39;s
+patents in a technology class that is new to them with <em>the same inventor&#39;s other patents at the
+same firm</em>. In a new field novelty goes up about 7%, average value goes down 1–3%, and the
+chance of a top-5% patent rises. The bet again. When the field-switching novice <strong>collaborates
+with someone who has patented in that field</strong>, the value penalty is more than erased (+8% on
+citations); leaning on the <strong>scientific literature</strong> does about three-quarters as much (+6%).</p>
+<p>They then push on causality with a legal accident: the 1985 Michigan Antitrust Reform Act
 inadvertently repealed the statute banning non-compete enforcement and so pushed inventors
 changing jobs in Michigan into unfamiliar fields. Used as an instrument, the estimates keep
-their sign and grow an order of magnitude — novelty up 48–65%, value down 41–59%. Two
-caveats on those numbers: they describe <strong>inventors who switched fields <em>because</em> the law
-changed</strong>, not inventors in general, and the two remedies have no instrument at all, so that
-half stays correlational. Experts and science look like maps that make unfamiliar terrain
-less dangerous. We don&#39;t know that they are.</p>
-<p><strong>And novelty is not the same thing as value.</strong> A final cold shower from
-<a href="https://doi.org/10.1002/smj.2294">Kaplan &amp; Vakili (2015)</a>. Rather than counting subclass
-pairs, they run a topic model over the abstracts of 2,276 fullerene and carbon nanotube
-patents and label the ones that introduce a genuinely new topic — novelty read from the
-inventors&#39; own words rather than from the patent office&#39;s filing cabinet, with three
-expert coders calibrating the threshold.</p>
+their sign and grow an order of magnitude — novelty up 48–65%, value down 41–59%. Three
+caveats. Those numbers describe <strong>inventors who switched fields <em>because</em> the law
+changed</strong>, not inventors in general. Conti leaves Michigan out on purpose, because the change
+coincided with a new anti-takeover law. And the two remedies have no instrument at all, so that
+half stays correlational; in these estimates either remedy alone makes up only part of the
+loss. Experts and science look like maps that make unfamiliar terrain less dangerous. We don&#39;t
+know that they are.</p>
+<p><strong>And novelty is not the same thing as value.</strong> <a href="https://doi.org/10.1002/smj.2294">Kaplan &amp; Vakili
+(2015)</a> run a topic model over the abstracts of 2,384
+families of fullerene and carbon nanotube patents and label the ones that introduce a
+genuinely new topic — novelty read from the inventors&#39; own words rather than from the patent
+office&#39;s filing cabinet.</p>
 <p>Those topic-originating patents do well: 1.4 times the citations of the average patent and
 roughly triple the chance of a top-5% breakthrough. But they come from <em>local</em> search —
 distant and diverse recombination is <strong>negatively</strong> associated with originating a new topic
 — while distant recombination is what predicts citations directly. The two paths pull
-against each other, so the total effect of distant recombination on breakthrough status
-comes out indistinguishable from zero. That&#39;s the &quot;double-edged sword,&quot; and only 20 of the
+against each other, so the total effect of distant recombination on citations comes out
+indistinguishable from zero. That&#39;s the &quot;double-edged sword,&quot; and only 20 of the
 189 topic-originating patents were also top-5% cited. Being novel and being valuable are
 distinct achievements, sometimes produced by opposite search strategies — though this is
 one narrow corner of materials science, not a general test.</p>
 <h2>Objection! It&#39;s all mismeasured</h2>
 <p>The honest objection is that &quot;impact&quot; here almost always means <strong>forward citations</strong>, and
 &quot;novelty&quot; means some index built from patent classes or reference lists. Both are proxies,
-and both are contested. When I wrote this post the first time I waved the objection away by
-counting studies. Having read the two measurement papers properly, I can&#39;t.</p>
+and both are contested.</p>
 <p><a href="https://doi.org/10.1016/j.respol.2020.104063">Fontana, Iori, Montobbio &amp; Sinatra (2020)</a>
-stress-test the two dominant science novelty indicators on 230,854 American Physical
-Society articles from 1985–2005, against a randomized null model, a set of Nobel-related
-and milestone papers, and standard interdisciplinarity measures. The Uzzi-style &quot;atypical
-combination&quot; measure, they find, largely overlaps with mere <strong>interdisciplinarity</strong> — and
-the &quot;first-ever combination&quot; measure, <em>which is Wang, Veugelers &amp; Stephan&#39;s</em>, &quot;finds it
-difficult to tell novel and non-novel articles apart.&quot;
-<a href="https://doi.org/10.1016/j.joi.2019.100979">Bornmann, Tekles, Zhang &amp; Ye (2019)</a> come at it
-from the other side, checking both scores against expert reviewers at F1000Prime who tag
-biomedical papers for presenting new findings. Their verdict splits the same way: they
-&quot;propose the use of novelty score U&quot; — the Uzzi-derived one — &quot;but question the use of
-novelty score W,&quot; which is again Wang, Veugelers &amp; Stephan&#39;s.</p>
-<p>That lands squarely on this post&#39;s science evidence. And my claim that five different
-operationalizations converge on one shape was too generous: only three of these studies
-estimate anything about dispersion or both tails — Fleming (2001), Verhoeven et al. (2016)
-and Wang et al. (2017). Uzzi et al. and Kaplan &amp; Vakili measure the upper tail only. Two of
-the three share an author, and the third is the one the validation studies question.</p>
-<p>What survives is the patent side. Fleming and Verhoeven et al. use <strong>classification-based</strong>
-novelty — never-before-seen pairs of technology classes — a different construction from the
-reference-list measures Fontana and Bornmann tested, and untouched by their critiques; they
-agree with each other across a two-month 1990 cohort and a thirty-year global population.
-Conti&#39;s law changes move both tails with no novelty index involved at all. And delayed
-recognition cuts in the claim&#39;s favour: if the breakthrough tail keeps filling in for years,
-short citation windows <em>understate</em> it. The science side, though, is one paper — and one
-whose measure two other papers say doesn&#39;t work.</p>
+stress-test the two dominant science novelty indicators on 230,854 American Physical Society
+articles from 1985–2005, against shuffled references, Nobel-related and milestone papers,
+and standard interdisciplinarity measures. The Uzzi-style &quot;atypical combination&quot; measure,
+they find, largely overlaps with mere <strong>interdisciplinarity</strong> — and the &quot;first-ever
+combination&quot; measure, <em>which is Wang, Veugelers &amp; Stephan&#39;s</em> (rebuilt here from physics
+subject codes), &quot;finds it difficult to tell novel and non-novel articles apart.&quot; <a href="https://doi.org/10.1016/j.joi.2019.100979">Bornmann,
+Tekles, Zhang &amp; Ye (2019)</a> come at it from the
+other side, checking both scores against expert reviewers at F1000Prime who tag biomedical
+papers for presenting new findings. They are kinder to the first score and just as doubtful
+about the second: they propose &quot;the use of novelty score U&quot; — the Uzzi-derived one — &quot;but
+question the use of novelty score W,&quot; which is again Wang, Veugelers &amp; Stephan&#39;s.</p>
+<p>That lands on both halves of this post. The Wang et al. result rests on the doubted score.
+And Fontana and co-authors carry the doubt over to patents: their findings, they write,
+&quot;call into question the claim&quot; that novel articles and patents &quot;are riskier in terms of
+impact but more likely to make a hit,&quot; and the patent study they name is Verhoeven et al.
+They did not run their test on patents, though, and nobody else cited here has.</p>
+<p>What keeps me from writing it all off is that the wider spread does not hang on one
+yardstick. Fleming&#39;s familiarity score and the chemical links of Foster et al. are built
+differently from the scores under attack, and both show it. Still, this is a small
+literature: Lee Fleming is an author of three of the studies above and Reinhilde Veugelers
+of three others.</p>
 <h2>Bottom line</h2>
-<p>I read the evidence on the headline claim — <strong>novel knowledge combinations raise the
-variance of impact more than the mean</strong> — as well supported for patents and provisional for
-science. That&#39;s a step down from where I started, and it comes with three honest dents. In
-biotechnology, the one setting where the breakthrough rate, the mean, and the failure rate
-were measured separately rather than inferred from a variance parameter, novelty shifted the
-whole distribution up rather than widening it. On the science side, the one study finding
-the variance pattern uses a score that fails both validation exercises this post cites. And
-almost none of it is causal: the two quasi-experiments nudge <em>incentives</em> rather than
-novelty itself, and each rests on a single treated state.</p>
+<p>Here is what each study finds when novelty goes up (a dash means it doesn&#39;t look):</p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Average</th>
+<th>Spread</th>
+<th>Top hits</th>
+<th>Failures</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fleming, US patents</td>
+<td>lower</td>
+<td>wider</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Verhoeven et al., patents</td>
+<td>lower, with controls</td>
+<td>wider</td>
+<td>more</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Arts &amp; Fleming, inventors in a new field</td>
+<td>lower</td>
+<td>–</td>
+<td>more</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Arts &amp; Veugelers, biotechnology patents</td>
+<td>higher</td>
+<td>–</td>
+<td>more</td>
+<td>fewer</td>
+</tr>
+<tr>
+<td>Kaplan &amp; Vakili, nanotube patents</td>
+<td>higher</td>
+<td>–</td>
+<td>more</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Wang et al., most novel 1% of papers</td>
+<td>higher</td>
+<td>wider</td>
+<td>more</td>
+<td>more</td>
+</tr>
+<tr>
+<td>Foster et al., biomedical papers</td>
+<td>higher</td>
+<td>wider</td>
+<td>more, inferred</td>
+<td>more, inferred</td>
+</tr>
+<tr>
+<td>Uzzi et al., papers</td>
+<td>–</td>
+<td>–</td>
+<td>more</td>
+<td>–</td>
+</tr>
+</tbody></table>
+<p>So I read the evidence as well supported on extreme hits, fairly well supported on a wider
+spread, and split on the average. Only two of these studies count failures directly, and they
+disagree. Almost none of it is causal: one quasi-experiment changes what risk is worth to a
+firm, the other changes which field an inventor works in, and neither assigns novelty
+itself.</p>
 <p>The practical upshot is a portfolio one. Variance is cheap to someone who can hold many
 bets and expensive to someone holding one. Take the Uzzi hit rates at face value: fund a
 hundred conventionally grounded projects with no unusual leap in them and you expect about
-six top-5% hits; add the atypical dash and you expect about nine — but a lone inventor
-staking a single distant-novelty bet faces mostly the fat failure tail, with no offsetting
-draw to rescue the average. Novelty is the right call for those built to absorb the
-variance: diversified funders, large labs, tenured scientists insured against a few flops.
-It is a much riskier call for the solo founder or the junior researcher who needs <em>this</em>
-paper to land. And our evaluation machinery has it backwards — short citation windows,
-impact-factor screens, and one-shot funding decisions all penalize precisely the bets whose
-value is a slow, fat tail. The levers for more breakthroughs are to <strong>hold novelty in a
+six top-5% hits; add the atypical dash and you expect about nine. A lone inventor staking
+everything on one such project faces the same odds with no second draw. Novelty is the right
+call for those built to absorb the variance: diversified funders, large labs, tenured
+scientists insured against a few flops. It is a riskier and slower call for the solo founder or
+the junior researcher who needs <em>this</em> paper to land. A portfolio is no cure-all, though:
+Fleming warns that outcomes are so skewed that not even entire economies can count on stable
+returns. And our evaluation machinery leans the wrong way: short citation windows,
+impact-factor screens, and funding decisions built on either may penalize precisely the bets
+whose value is a slow, fat tail. The levers for more breakthroughs are to <strong>hold novelty in a
 portfolio, judge it on long horizons, anchor it to a familiar base, and pair the bold with
 the expert</strong> — not to exhort everyone to be more original.</p>
 <p>So by all means be novel. Just know that you&#39;re probably buying a lottery ticket, price it
 like one, and make sure you can afford to lose.</p>
 <h2>What we don&#39;t know</h2>
 <ul>
-<li><strong>Does the pattern survive a better novelty measure for science?</strong> The science-side
-variance result depends on a score that the two studies which tried hardest to validate it
-both question. Someone should re-run it with the score that <em>did</em> pass.</li>
-<li><strong>Is biotech the exception or the rule?</strong> Arts &amp; Veugelers found a mean shift in the one
-field where all three quantities were measured directly rather than inferred from a
-dispersion parameter. Nobody has repeated that exercise elsewhere, so we don&#39;t know whether
-the variance story is a fact about invention or an artefact of how it is estimated.</li>
-<li><strong>Is the tail worth the price?</strong> Almost no one has computed the <em>risk-adjusted</em> return to
-novelty — whether the fat upside compensates for the fat downside, and for whom. The
-portfolio logic above is a sketch, not a measured price for risk.</li>
+<li><strong>Do novel patents fail more often?</strong> Across all technologies, the studies here measure the
+spread and the top. Only the biotechnology study counts failures, and it finds fewer.</li>
+<li><strong>Is it the field or the yardstick?</strong> Biotechnology breaks the pattern, but on a much finer
+definition of novelty. Running both definitions on the same patents would tell the two apart.</li>
+<li><strong>Is the tail worth the price?</strong> Foster and co-authors try to answer this. Papers with a new
+link average 11.0 citations against 8.4 for papers that repeat known ones, so the gain is gone
+if a novel project is 24% less likely to get published at all. They suspect the real gap is
+larger. None of the patent studies here attempts the sum.</li>
 <li><strong>Citations aren&#39;t welfare.</strong> Forward citations track technological influence, not private
 profit or social value, and the three can diverge.</li>
 <li><strong>We may be measuring the upside too early.</strong> Most studies use citation windows of 5–10

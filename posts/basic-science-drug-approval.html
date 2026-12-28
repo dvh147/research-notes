@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Basic science doesn't get drugs approved on its own</title>
-<meta name="description" content="Fundamental, predictive science by itself does not raise a drug candidate's chance of reaching the market; the candidates that get approved are the ones whose scientific base combines fundamental understanding with contextualized, applied knowledge about how things behave in real bodies.">
+<meta name="description" content="Drug candidates that build on fundamental, predictive science alone are unlikely to reach the market. Those whose scientific base combines fundamental understanding with contextualized, applied knowledge about how things behave in real bodies are more likely to be approved, according to one observational study of 5,613 candidates.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -15,29 +15,31 @@
 </header>
 <main>
 <article class="post"><a class="back" href="../index.html">&larr; all notes</a>
-<p class="meta"><time>2026-08-27</time> &middot; 14 min read &middot; <span class="tag">innovation</span> <span class="tag">science</span></p>
-<aside class="status checked"><p><strong>Checked</strong> on 27 August 2026 against the full texts of the papers it cites, as far as they could be obtained.</p></aside>
-<p>The best short answer anyone has given to the question <em>what does science actually do
-for invention?</em> is that science works like a map. Inventors search by combining
+<p class="meta"><time>2026-08-27</time> &middot; 15 min read &middot; <span class="tag">innovation</span> <span class="tag">science</span></p>
+<aside class="status checked"><p><strong>Checked</strong> on 28 December 2026 against the full text of 13 of the 18 papers it cites. What it says about the other 5 rests on abstracts or secondary sources. On 28 December 2026 a second AI agent, which had not written the note and could not see the first check, went looking for errors; what it found is corrected here. <strong>What changed:</strong> The section arguing that basic and applied knowledge must sit in one mind is gone: in the study behind it, teams that include a doctor-scientist do about as well as mixed teams, and teams of doctors alone do best. The 13.8% approval rate is now given per drug and disease, and drug makers turn out to be an exception to the retreat of companies from science.</p></aside>
+<p>The best short answer I know to the question <em>what does science actually do for
+invention?</em> is that science works like a map. Inventors search by combining
 things — a molecule with a delivery mechanism, a sensor with an algorithm — and most
 combinations are useless. In 2004 Lee Fleming and Olav Sorenson argued in
 <a href="https://doi.org/10.1002/smj.384">Science as a map in technological search</a> that when
 inventors understand the underlying principles, they go more directly to the useful
 combinations, abandon dead ends faster, and keep going when an experiment comes back
-negative. They tested it on every US patent granted in May and June of 1990 — 17,264
-of them — comparing patents whose inventors drew on scientific literature against
-those that did not, and found the advantage was largest where the combined components
-interact most tightly. It is a correlation across patents rather than an experiment,
-but the metaphor has been standard ever since, and it is the intellectual
-justification for a great deal of public money.</p>
+negative. They tested it on 16,822 US patents granted in May and June of 1990,
+comparing patents that cite scientific articles with patents that do not. Where the
+combined components interact to an average degree, the first group is cited 9.5% more
+by later patents; where they interact very tightly, 20.3% more. It is a correlation
+across patents rather than an experiment, but I find the picture hard to improve on.</p>
 <p>Now look at the field where the map should be best. We have spent half a century and
 extraordinary sums mapping human biology — the genome, the proteome, receptor
-structures, signalling pathways. And an industry-sponsored drug candidate that begins
-phase 1 trials still has roughly a <strong>13.8% chance of ever being approved</strong>. That
-figure comes from Chi Heem Wong, Kien Wei Siah and Andrew Lo, who assembled
+structures, signalling pathways. And when a company takes a drug into phase 1 trials
+for some disease, the chance that it is ever approved for that disease is still only
+about <strong>13.8%</strong>. That figure comes from Chi Heem Wong, Kien Wei Siah and Andrew Lo, who
+used
 <a href="https://academic.oup.com/biostatistics/article/20/2/273/4817524">406,038 clinical-trial records covering 21,143 compounds</a>
-between 2000 and 2015 and traced each development path through to its end. Roughly
-seven in eight candidates that enter human testing never make it.</p>
+from 2000 to 2015 and followed each drug, disease by disease, from phase to phase. (The
+13.8% is for the third of those records that companies sponsored.) One drug is often
+tried in several diseases; for its lead disease the chance is 21.6%. Either way, most of
+what enters human testing never makes it.</p>
 <p>Something is wrong with the map, or with how we are reading it. The claim of this
 post is narrow and, I think, important:</p>
 <blockquote>
@@ -73,66 +75,63 @@ the firm supplies the applied half from its own prior work rather than borrowing
 what to build on, the estimate absorbs whatever else distinguishes them: if the firms
 with better applied science are also the firms with better chemists and better trial
 designers, that shows up here as an effect of applied science. This is a pattern to
-explain, not a lever to pull. Second — and I would rather say this than not — I was
-not able to read the full text of this paper, only its published abstract, so the
-direction and significance of the result are as the author states them and no
-magnitude appears anywhere in this post. Elsevier does not serve the article to
-anything but a browser.</p>
+explain, not a lever to pull. Second, I could read only the published abstract, not the
+full paper. So I know the direction of the result, as the author states it, but I cannot
+tell you how large the effect is.</p>
 <p>So the right language is <em>the best evidence suggests</em>, not <em>we know</em>. What makes me
 take it more seriously than a lone correlation is that the outcome variable is
 unusually hard to argue with — actual market approval, not forward citations — and
-that four other literatures, with entirely different designs and datasets, point the
-same way.</p>
+that several other studies, with different designs and data, each support a part of it.
+They are single studies, and less independent than they look: Anckaert is also an author
+of one of them, and Michelle Gittelman of two. One goes against half of the claim, as we
+will see.</p>
 <h2>Why the map fails inside a body</h2>
-<p>Here is the mechanism, and it is worth spelling out because it explains why drugs
-should be different from, say, semiconductors.</p>
+<p>Here is the mechanism, and it is worth spelling out because it suggests why drugs may
+be a special case.</p>
 <p>Think of every screening model, animal model, or mechanistic theory as a <em>test</em> that
 tells you whether a compound will work in humans. What makes a test useful is not how
-fast you can run it but how well its verdict correlates with the truth. John Scannell
+fast you can run it but how well its verdict correlates with the truth. Jack Scannell
 and Jim Bosley call this <strong>predictive validity</strong>, and in
 <a href="https://doi.org/10.1371/journal.pone.0147215">When quality beats quantity</a> (2016)
 they build a decision-theoretic simulation of drug discovery around it. This is a
 model rather than a measurement: they are not estimating what happened, they are
-working out what must follow if screening tests relate to clinical reality the way the
-evidence suggests they do.</p>
+working out what must follow if a test&#39;s scores and the results in patients are related
+by a joint bell curve.</p>
 <p>The result is startling once you see it. Over much of the parameter space they
 examine, an absolute change of <strong>0.1</strong> in the correlation between a screening model&#39;s
 output and true clinical utility — from 0.4 to 0.5, say — affects your hit rate more
 than a <strong>tenfold</strong> increase in how many compounds you can screen. A 0.1 correlation
 shift feels small and unmeasurable; a tenfold throughput gain feels enormous. The
 arithmetic says the small, invisible thing dominates.</p>
-<p>A toy version makes this concrete. Suppose 1 in 100 compounds really works, and your
-screen flags 10% of everything as promising. If the screen is only weakly related to
-the truth, most of what it flags is noise: you screen 10,000 compounds, flag 1,000,
-and perhaps 20 of them are real — a 2% hit rate among your flags. Now make the screen
-meaningfully better without touching its speed, so that it catches most real winners
-and flags far fewer duds. Flag only 200 compounds and get 60 real ones, and your hit
-rate is 30%. To reach that by brute force instead, you would have to screen well over
-a hundred thousand compounds — and every one of those extra screens costs money and
-time. Speed is linear. Validity is not.</p>
+<p>A toy version makes this concrete; the arithmetic is mine, done in their model. Suppose
+1 in 100 compounds really works, and you take forward only the best-scoring 1 in every
+10,000 you screen. If scores correlate 0.4 with the truth, 21% of your picks really
+work. Screen ten times as many for every pick, so that only the best 1 in 100,000 goes
+forward, and it becomes 28%. Or keep 1 in 10,000 and raise the correlation to 0.5, and
+it becomes 35%. The weaker the test, the less brute force buys: at a correlation of 0.2,
+screening ten times as many takes you from 6% to 7%.</p>
 <p>That reframes the whole problem. Basic science is very good at producing <em>rules</em>: this
 receptor does that, this pathway regulates this. Rules are what make a screening model
 possible in the first place. But the validity of the model — whether its verdict
 tracks what happens in a living, variable human — is an empirical property that only
 contact with real bodies establishes. Anckaert&#39;s phrase for the gap is the one I
-would use: between the predictive rules of basic research and the unpredictable
-outcomes that emerge in variable states of human physiology.</p>
-<p>Michelle Gittelman got to the same place from history rather than decision theory. In
-<a href="https://doi.org/10.1016/j.respol.2016.01.007">The revolution re-visited</a> (2016) she
+would use: between the predictive rules of basic research and the &quot;unpredictable
+outcomes that emerge in variable states of human physiology.&quot;</p>
+<p>Michelle Gittelman got to a similar place from history rather than decision theory.
+<a href="https://doi.org/10.1016/j.respol.2016.01.007">The revolution re-visited</a> (2016)
 compares two research paradigms in medicine. In the older clinical paradigm, discovery
 starts with observation of actual patients and proceeds by feedback: you notice
 something, you try something, the patient tells you whether it worked. In the
 genetics paradigm that displaced it, discovery starts with a precisely specified
-molecular target, and feedback from patients arrives only at the very end of a long
-and expensive pipeline. Her argument is that biological complexity favours the first,
-and — this is the sharp part — that the switch to the second was propelled by
-post-war institutional changes largely disconnected from any evidence that it worked
-better.</p>
+molecular target, and feedback from patients arrives only late in a long and expensive
+process. The argument is that biological complexity favours the first, and — this is
+the sharp part — that the switch to the second was propelled by post-war institutional
+changes largely disconnected from any evidence that it worked better.</p>
 <p>I want to be careful about the evidentiary status here. Gittelman&#39;s paper is a
 historical and conceptual comparison, not a measurement; Scannell and Bosley&#39;s is a
 simulation. Neither is an estimate of the effect this post claims. What they provide
-is a <em>reason</em> the effect should exist, produced independently and years before
-Anckaert&#39;s data. That is worth something, but it is not a second data point.</p>
+is a <em>reason</em> the effect should exist, published nine years before Anckaert&#39;s paper.
+That is worth something, but it is not a second data point.</p>
 <h2>The people who carry both halves</h2>
 <p>If the argument is right, then the scarce input is not basic science and it is not
 applied science. It is people and organisations that hold both.</p>
@@ -144,185 +143,189 @@ experience the lead investigator brought. Trials led by investigators with a bal
 set of skills across <em>both</em> basic and applied science — they call this horizontal
 skill — were more likely to succeed, under both funding sources. Investigators whose
 experience was spread across many different disease areas did <em>worse</em>, though those in
-industry-funded trials could offset that if they also had basic-research skills.
+industry-funded trials could soften that if they also had basic-research skills.
 Breadth across the basic-applied divide helps; breadth across diseases does not. This
-too is a comparison across trials rather than an experiment.</p>
+too is a comparison across trials rather than an experiment, and here too I know the
+direction but not the size.</p>
 <p>Anckaert has also looked at the supply side of this, with David Cassiman and Bruno
 Cassiman, in
 <a href="https://doi.org/10.1016/j.respol.2019.103900">Fostering practice-oriented and use-inspired science in biomedical research</a>
 (2020). Two findings. First, basic research done by clinical scientists — people who
 see patients — draws more on the applied literature and triggers more applied and
 industrial follow-on work than a set of randomly matched basic-science articles.
-Second, they track what happens to clinicians who win the Senior Clinical Investigator
-fellowship from Research Foundation Flanders, which partly buys them out of their
-clinical duties: they publish more and shift toward basic science that integrates
-bench and bedside. The bottleneck, in other words, is time — the people best placed to
-produce the combined knowledge base are the people whose days are consumed by patient
-care.</p>
-<p>That fellowship is the closest thing to a policy lever anywhere in this literature,
-and it is worth being clear that it is a competitive award rather than a coin flip:
-the clinicians who win one differ from those who do not, in ways that plausibly also
-affect what they publish.</p>
-<h3>One mind, not two people</h3>
-<p>Now the finding that complicates the story, and then resolves it. Ayfer Ali and
-Michelle Gittelman studied
+Second, they follow 84 clinicians who won the Senior Clinical Investigator fellowship
+from Research Foundation Flanders, which partly buys them out of their clinical duties,
+and compare them with 84 similar clinicians who did not. After the award the winners
+publish about 24% more, and the extra papers are basic science. The average paper is no
+closer to practice than before; there are simply more of them. The bottleneck, in other
+words, is time — the people best placed to produce the combined knowledge base are the
+people whose days are consumed by patient care.</p>
+<p>That fellowship is the closest thing to a policy lever in this section, but it is a
+competitive award rather than a coin flip: the clinicians who win one may still differ
+from their matches in ways that affect what they publish.</p>
+<h3>Doctors plus scientists, or just doctors?</h3>
+<p>Now the finding that complicates the story. Ayfer Ali and Michelle Gittelman studied
 <a href="https://doi.org/10.1016/j.respol.2016.03.015">patents and licences from two prominent academic medical centres over thirty years</a>
-(2016), asking which patents went on to be licensed by a firm — a market test of
-whether an invention is worth developing. Inventions from teams made up of clinicians
-were more likely to be licensed than inventions from teams of basic scientists. But
-inventions by <em>mixed</em> teams of clinicians and basic scientists were <strong>not</strong> more
-likely to be licensed. Putting the two paradigms in a room together did not produce
-the combination benefit. They read this as evidence that the two are distinct cultures
-of work that &quot;defy a simple arithmetic of combining the skills of individuals on
-teams.&quot;</p>
-<p>Read carelessly, that looks like it sinks the claim. Read carefully, it sharpens it,
-because of one further result in the same paper: what raises the odds of a licence is
-the presence of an MD <em>or an MD-PhD</em>, and — their words — the only time a PhD
-scientist has a positive effect on licensing is when that scientist is <strong>also</strong> a
-clinician.</p>
-<p>That is the distinction the rest of this post needs. It is not that combining basic
-and applied knowledge fails; it is that the combination has to happen <em>inside one
-head</em>, not across a table. A clinician-scientist who has done both carries the tacit,
-contextual knowledge of what actually happens to patients and the formal machinery of
-mechanism at once, and can tell which of the rules apply here. Two specialists, each
-holding one half, apparently cannot assemble the same thing by talking.</p>
-<p>Anckaert&#39;s data point the same way from the firm&#39;s side: his combination effect is
-strongest when the firm supplies the applied insight <em>from its own prior work</em>.
-Internalised, not outsourced. Two very different settings — academic patent licensing
-and pharmaceutical approval — landing on the same shape.</p>
-<p>I would still hold this a rung below the main claim. Ali and Gittelman&#39;s outcome is
-licensing at two American academic medical centres, not drug approval, and it is an
-observational comparison with controls rather than an experiment. It is convergence,
-not proof.</p>
+(2016), asking which of 495 patented inventions went on to be licensed by a firm — a
+market test of whether an invention is worth developing. Inventions from teams made up
+of clinicians were more likely to be licensed than inventions from teams of basic
+scientists. But inventions by <em>mixed</em> teams of clinicians and basic scientists were
+<strong>not</strong> more likely to be licensed. Putting the two paradigms in a room together did
+not produce the combination benefit. Their explanation is that the two are different
+research paradigms that &quot;defy a simple arithmetic of combining the skills of individuals
+on teams.&quot;</p>
+<p>It is tempting to rescue the claim by saying that the combination has to happen <em>inside
+one head</em>, not across a table. The paper tests that too, and it does not help. Teams
+that include an MD-PhD, someone trained as both doctor and scientist, do about as well as
+teams that pair a doctor with a scientist, and neither does significantly better than a
+team of PhDs alone. The teams that stand out are made up only of doctors. With an MD-PhD
+as its <em>leader</em> a team is more likely to get a licence than with a PhD, but the same goes
+for an ordinary MD. What helps is clinical training, not the combination.</p>
+<p>So this study supports one half of my claim and goes against the other. Basic science on
+its own does worse, but what does best is applied knowledge on its own. There are ways to
+square that with Anckaert. The study asks who is on the team, not what science an
+invention builds on, and a doctor can use basic science without holding a PhD. A licence
+is an early bet, while approval is the verdict at the end, and these inventions include
+medical devices as well as drugs. It is also an observational comparison at two Harvard
+hospitals, so I would not let it overrule 5,613 drug candidates. But it is the best reason
+I know to doubt the word <em>combination</em>.</p>
 <h2>Objection! This is just an argument against funding basic research</h2>
 <p>It is not, and I want to be emphatic because this is the misreading the claim invites.</p>
-<p>The evidence that public basic research pays off is strong and comes from designs far
-better than anything in this post. Pierre Azoulay, Joshua Graff Zivin, Danielle Li and
-Bhaven Sampat found a way to compare research areas that got more NIH money against
-areas that got less <em>for reasons unrelated to how promising they were</em> — the NIH
-awards grants in rank order within fixed budget envelopes, so an area can end up
-funded or not because of where an arbitrary cutoff happened to fall. Using
+<p>The evidence that public research pays off is stronger than anything in this post, and
+the best of it comes from a far better design. Pierre Azoulay, Joshua Graff Zivin,
+Danielle Li and Bhaven Sampat found a way to compare research areas that got more NIH
+money against areas that got less <em>for reasons unrelated to how promising they were</em> —
+the NIH awards grants in rank order within fixed budget envelopes, so two areas with
+equally good applications can end up with different amounts of money because of where an
+arbitrary cutoff happened to fall. Using
 <a href="https://doi.org/10.1093/restud/rdy034">that variation</a> (2019), they find a $10
 million increase in NIH funding produces a net increase of 2.7 private-sector patents.
 Ufuk Akcigit, Douglas Hanley and Nicolas Serrano-Velarde, in
 <a href="https://doi.org/10.1093/restud/rdaa061">Back to Basics</a> (2021), estimate large
-spillovers from basic research inside a structural growth model. And Belderbos,
-Kelchtermans and Leten, studying
-<a href="https://doi.org/10.1080/13662716.2021.1997723">large R&amp;D-spending pharmaceutical firms from 1995 to 2015</a>
-(2022), find that internal basic research does raise innovation performance — mostly
-by building the firm&#39;s capacity to absorb science done elsewhere.</p>
-<p>That last mechanism is the key to reconciling everything. Basic research can be
-enormously valuable as an <em>input</em> to the process — it generates the rules, it builds
-the ability to read other people&#39;s rules, it seeds the applied work that comes later —
-while still being a poor predictor of whether <em>this particular compound</em> survives
-phase 2. Those are different questions with different units of analysis. A field can
-badly need basic science in aggregate and still not get a specific drug approved with
-it.</p>
+spillovers from basic research inside a structural growth model of French firms.</p>
+<p>It also seems to pay inside drug companies. Belderbos, Kelchtermans and Leten, studying
+<a href="https://doi.org/10.1080/13662716.2021.1997723">50 large R&amp;D-spending pharmaceutical firms from 1995 to 2015</a>
+(2022), find that 1% more internal basic research goes with 0.23% more patents, weighted
+by citations. That is an association, and the outcome is patents rather than approvals.
+They can trace a third of it to a mechanism, mostly the firm&#39;s capacity to absorb
+science done elsewhere; the rest is unexplained.</p>
+<p>None of this conflicts with the claim. Basic research can be enormously valuable as an
+<em>input</em> to the process — it generates the rules, it builds the ability to read other
+people&#39;s rules, it seeds the applied work that comes later — while still being a poor
+predictor of whether <em>this particular compound</em> survives phase 2. Those are different
+questions with different units of analysis. A field can badly need basic science in
+aggregate and still not get a specific drug approved with it.</p>
 <p>There is a related asymmetry worth noting, because it distorts what gets done. Qing Ke
 scored <a href="https://doi.org/10.1016/j.joi.2019.100998">5 million MEDLINE-indexed biomedical papers</a>
-(2020) on how basic or clinical each one is, and found a systematic citation
-disadvantage for clinically oriented work: it collects far fewer citations and is far
-less likely to become a hit paper than basic-science work, and the gap narrows but
-does not close over longer citation windows. If the contextual knowledge is what
-converts candidates into drugs, and the metrics we use to evaluate scientists
-systematically undervalue producing it, we have built an incentive system pointed away
-from the bottleneck.</p>
+(2020) on how basic or clinical each one is, and found that clinical work is undercited,
+above all at first. One point on the scale, which is more than the distance between a
+typical basic and a typical clinical paper, goes with 41% fewer citations after three
+years but only 12% fewer after fifteen. The odds of becoming a hit paper, in the top 1%
+of its field and year, start 53% lower and end up 8% <em>higher</em>. If the contextual
+knowledge is what converts candidates into drugs, and we judge scientists on how often
+their recent work is cited, we have built an incentive system pointed away from the
+bottleneck.</p>
 <h2>Objection! Firms already left basic science, and for other reasons</h2>
-<p>Large firms have in fact retreated from basic research. Ashish Arora, Sharon Belenzon
-and Andrea Patacconi matched Web of Science publications to US publicly traded firms
-and documented
+<p>Large US firms have in fact retreated from research, but drug makers are an exception.
+Ashish Arora, Sharon Belenzon and Andrea Patacconi matched Web of Science publications
+to US publicly traded firms and documented
 <a href="https://doi.org/10.1002/smj.2693">the decline of science in corporate R&amp;D</a> (2018)
 between 1980 and 2006: company scientists publish less, and the market value
 attributable to scientific research fell while the value attributable to patents held
-steady. Federico Bignone and Francesco Lissoni, looking at
+steady. In drugs, though, publications rose, everywhere except in the top journals, and
+the value of the science shows no clear fall. Federico Bignone and Francesco Lissoni,
+looking at
 <a href="https://doi.org/10.1080/13662716.2025.2560934">US corporate publications from 1980 to 2014</a>
 (2025), find corporate science has become progressively more applied and less basic
-than academic science — firms drifting, in Stokes&#39;s terms, out of Pasteur&#39;s quadrant
-toward Edison&#39;s.</p>
-<p>Tempting as it is, I cannot read this as firms discovering what this post argues.
-There are at least two rival explanations, and both are better identified. Arora,
+than academic science. Most of that comes from established large firms in specific
+sectors, drifting, in Donald Stokes&#39;s terms, out of Pasteur&#39;s quadrant (basic research
+with a use in mind) toward Edison&#39;s (purely applied work).</p>
+<p>Tempting as it is, I cannot read this as firms discovering what this post argues. If it
+were, drug makers should have led the retreat. And there are rival explanations. Arora,
 Belenzon and Lia Sheer, using
 <a href="https://doi.org/10.1257/aer.20171742">800,000 corporate publications</a> (2021), show
 that firms produce more research when they use it internally and less when rivals use
-it — a story about appropriability, not efficacy. And Joshua Krieger, Danielle Li and
-Dimitris Papanikolaou, in
+it — a story about who captures the benefits, not about whether the science works. They
+do not claim that the link is causal. And Joshua Krieger, Danielle Li and Dimitris
+Papanikolaou, in
 <a href="https://doi.org/10.1093/rfs/hhab024">Missing novelty in drug development</a> (2022),
 measure how chemically similar each new candidate is to drugs that came before, and
-then watch what firms do when Medicare Part D arrives and unexpectedly enlarges the
-market for drugs sold to the elderly. Firms whose net worth jumped moved toward
-<em>more</em> novel candidates — which is what you would expect if they had been holding back
-out of financial caution rather than scientific judgement. That is a story about
-finance.</p>
-<p>Three explanations, one observed retreat. The corporate-behaviour evidence is
-consistent with this post&#39;s claim but does not distinguish it from the alternatives,
-and I would not cite it as support.</p>
+then watch what firms do when Medicare Part D enlarges the market for drugs sold to the
+elderly. Firms whose net worth jumped moved toward <em>more</em> novel candidates — which is
+what you would expect if they had been holding back out of financial caution rather than
+scientific judgement. That is about novel drugs, not about basic research, but it shows
+that playing safe can have financial reasons.</p>
+<p>So the retreat has other explanations, and it is hard to see in the one industry this
+post is about. I would not cite it as support.</p>
 <h2>Objection! Maybe drugs are special</h2>
 <p>Probably they are, and that is a feature of the claim rather than a defect in it.</p>
 <p>Fleming and Sorenson&#39;s own paper says the value of science varies systematically
-across applications — it helps most where components are tightly coupled and the
-search landscape is rugged. Kwanghui Lim compared
+across applications — it helps most where components are tightly coupled, so that
+changing one means changing the others. Kwanghui Lim compared
 <a href="https://doi.org/10.1016/j.respol.2003.08.001">semiconductors and pharmaceuticals from 1981 to 1997</a>
 (2004) and found innovation in semiconductors depends mainly on applied research while
 pharmaceutical innovation is tied to both. Anckaert and Bruno Cassiman, tracing who
 produces the novel, high-value inventions in
 <a href="https://doi.org/10.1093/icc/dtaf022">lithium-ion batteries</a> (2025), find they come
 from inventors building on their <em>own</em> accumulated knowledge of the field rather than
-from outsiders arriving with fresh perspectives — another case where the
-abstract-knowledge story needs a boundary.</p>
-<p>The unifying idea is not &quot;science does not help.&quot; It is that the usefulness of
-abstract knowledge depends on how well the systems we can model resemble the system we
-actually care about. In semiconductors, the fabricated device is close to the modelled
-device. In medicine, the assay is a long way from the patient. Where that gap is wide,
-contextual knowledge is not a supplement to fundamental understanding — it is the
-thing that makes fundamental understanding usable.</p>
+from outsiders arriving with fresh perspectives. That knowledge includes their own
+science, so the lesson there is about experience, not about basic against applied.</p>
+<p>My own guess at a unifying idea is that the usefulness of abstract knowledge depends on
+how well the systems we can model resemble the system we actually care about. In
+medicine, the assay is a long way from the patient. Where that gap is wide, contextual
+knowledge may be what makes fundamental understanding usable. But Lim&#39;s comparison does
+not fit the guess neatly: a chip presumably behaves far more like its model than a body
+does, and yet it is in drugs that basic research matters. Perhaps drugs need basic
+research more than most products do, and still cannot get by on it alone.</p>
 <h2>Bottom line</h2>
 <p>I read the evidence as saying: <strong>for drugs, a scientific base made only of
-fundamental, predictive knowledge is not enough to get a candidate approved, and the
-combination with contextualized applied knowledge is what does the work — with the
-combination most likely to pay off when it sits inside a single person or firm rather
-than being assembled across a collaboration.</strong></p>
-<p>The best direct evidence is one observational study of 5,613 candidates, whose full
-text I could not obtain. The mechanism has an independent decision-theoretic and
-historical case behind it. And three separate literatures — on trial investigators, on
-academic medical centre inventors, and on clinical scientists — point the same way
-from different data, with the academic medical centre evidence supplying the
-&quot;one mind, not two people&quot; refinement.</p>
+fundamental, predictive knowledge is usually not enough to get a candidate approved,
+and candidates that combine it with contextualized, applied knowledge have better
+odds.</strong> I am surer of the first half than of the second. That the <em>combination</em> is what
+counts, rather than the applied knowledge by itself, rests on two studies that I know
+only from their abstracts, Anckaert&#39;s and Haeussler and Assmus&#39;s, and the evidence on
+licences points the other way.</p>
+<p>The best direct evidence is one observational study of 5,613 candidates. The mechanism
+has a decision-theoretic and a historical case behind it. And three single studies — of
+trial investigators, of inventors at two hospitals, and of clinical scientists — each
+support a part of it from different data: the first the value of holding both kinds of
+skill, the other two the value of clinical knowledge.</p>
 <p>I would bound that fairly tightly. It is a claim about pharmaceuticals, where the gap
 between what we can model and what we need to predict is unusually wide. It rests on
-correlations, not on any experiment. It says nothing against funding basic research —
-the aggregate case for that is stronger than the case for anything in this post. And
-no paper here measures the thing you would most want measured: how much the odds of
-approval actually move.</p>
+correlations, not on any experiment. And it says nothing against funding basic research:
+the aggregate case for that is stronger than the case for anything in this post.</p>
 <p>What follows is more speculative than anything above it. If I had to give a
 probability that the core finding survives a genuinely causal replication with better
-data, I would say something like two in three — high enough to act on if you are
-choosing what kind of science to fund at the margin, not high enough to restructure a
-research portfolio around.</p>
+data, I would say something like two in three for the first half, and no better than
+even for the second. That is high enough to act on if you are choosing what kind of
+science to fund at the margin, not high enough to restructure a research portfolio
+around.</p>
 <h2>What we don&#39;t know</h2>
 <ul>
-<li><strong>How big is the effect?</strong> Nowhere in this literature is there a number a
-policymaker could use. Does adding applied science to a candidate&#39;s knowledge base
-move approval odds by one percentage point or ten?</li>
-<li><strong>Does the &quot;one mind&quot; result generalise?</strong> It rests on licensing at two American
-academic medical centres. Whether clinician-scientists inside pharmaceutical firms
-show the same advantage over clinician-plus-scientist teams is untested.</li>
+<li><strong>How big is the effect?</strong> Does adding applied science to a candidate&#39;s knowledge base
+move approval odds by one percentage point or ten? Anckaert&#39;s published abstract does
+not say.</li>
+<li><strong>Is it the combination, or just the applied half?</strong> Anckaert&#39;s result says the mix
+wins. Ali and Gittelman&#39;s says that teams of clinicians alone do best. A study that
+scored both the science behind a candidate and the training of the people behind it
+could tell the two apart.</li>
 <li><strong>Would it replicate causally?</strong> The ideal design would use variation in the
 <em>availability</em> of applied knowledge in a disease area that is unrelated to how
 promising the area is — something like the NIH funding-rule trick, applied to the
 composition rather than the level of science.</li>
 <li><strong>Does it hold outside pharmaceuticals?</strong> Agriculture, materials, and climate
 technologies all have wide gaps between the modelled system and the target system.
-Nobody has run this test there.</li>
+I have not found a study that runs this test there.</li>
 <li><strong>Has it changed since 2008?</strong> The sample ends before machine-learning models of
 protein structure and before large-scale real-world-evidence data. Both are, in
 effect, attempts to raise predictive validity. Whether they have is an open
 empirical question — and on Scannell and Bosley&#39;s arithmetic, a 0.1 improvement
-would matter more than any amount of extra screening capacity.</li>
+would often matter more than ten times the screening capacity.</li>
 </ul>
 <h2>Related reading</h2>
 <ul>
 <li><a href="size-of-the-return-to-public-science.html">The return to public science keeps surviving better methods (its sign, at least)</a> — why the aggregate case for basic research is much stronger than the per-candidate case examined here</li>
-<li><a href="inventions-stand-on-recent-science.html">Most breakthrough inventions stand on recent science</a> — the general version of the science-to-invention link this post qualifies</li>
+<li><a href="inventions-stand-on-recent-science.html">Inventions closest to science are the most influential, but only somewhat more valuable to their owners</a> — the general version of the science-to-invention link this post qualifies</li>
 <li><a href="market-size-directs-invention.html">We invent for the markets that can pay</a> — the other big filter on which drugs get developed</li>
 <li><a href="ai-method-of-invention.html">AI may be a general-purpose method of invention, but so far it redirects research more clearly than it speeds it up</a> — the most plausible route to raising predictive validity</li>
 </ul>
