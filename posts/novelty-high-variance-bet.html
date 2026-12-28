@@ -53,8 +53,7 @@ subclasses as the &quot;components&quot; an invention is assembled from. Score e
 often, and how recently, exactly the same set of subclasses had been used before. Then fit a
 count model of forward citations in which that score can move not only the predicted number
 of citations but the <strong>dispersion parameter</strong> governing how far actual citations scatter
-around that prediction. The scatter is usually a statistical nuisance; Fleming made it an
-outcome.</p>
+around that prediction.</p>
 <p>The finding: the less familiar the combination, the <strong>fewer citations a patent gets on
 average, and the more its citations scatter around that average</strong>. That fits the paper&#39;s
 argument that trying new things &quot;implies an increase in the variability that can result in
@@ -62,7 +61,7 @@ both failure and breakthrough,&quot; with two qualifications. For a typical pate
 small: at the average familiarity score the variance is 2.2% lower than for a combination
 never used before, though for the most familiar combinations the gap reaches 64%. And it
 holds for new <em>combinations</em> only. For the components themselves the result ran against the
-paper&#39;s own prediction: very familiar ones went with more scatter, not less.</p>
+paper&#39;s own prediction: very familiar ones went with more scatter, not less. Total past use pulls the average the other way: a very common combination runs dry, and citations fall.</p>
 <p>The design compares patents from a single two-month cohort, with controls and no natural
 experiment. Fleming concedes that the lower average may simply reflect the stage a
 technology has reached in its life cycle, but adds that this reservation does not touch the
@@ -77,7 +76,7 @@ and every flameout is in the novel pile.</p>
 <h2>In patents: a wider spread and more extreme hits</h2>
 <p><a href="https://doi.org/10.1016/j.respol.2015.11.010">Verhoeven, Bakker &amp; Veugelers (2016)</a> take
 the question to far more patents, with a different measure of novelty. They build &quot;ex ante&quot;
-flags — computable <em>from the patent document at filing</em>, before you know how it did — for
+flags — computed <em>from the patent documents</em>, not from how the patent did later — for
 5.3 million patent families filed at the European, US and international offices between 1980
 and 2011. A patent is novel <strong>in recombination</strong> if it joins two technology classes never
 previously joined, and novel <strong>in knowledge origins</strong> if it cites a technology class or a
@@ -91,10 +90,8 @@ mean-and-dispersion model on them.</p>
 only in regressions that compare patents of the same field, year, filing offices, family
 size and number of combinations. There, novelty in recombination goes with about 9% fewer
 citations and 10% more dispersion, and novelty in technological origins with 12% fewer and
-4% more. Novelty in <em>scientific</em> origins, on its own, also goes with slightly fewer
-citations, and with no extra dispersion. Only the rare patent that is novel on all three
-dimensions at once — 0.3% of the population — has <strong>both</strong> a higher mean and a higher
-dispersion: it escapes the trade-off rather than embodying it.</p>
+4% more. Novelty in <em>scientific</em> origins goes with about 5% more citations, or 2% fewer for patents novel on that count alone, and with no extra dispersion. Only the rare patent that is novel on all three
+dimensions at once — 0.3% of the population — has <strong>both</strong> a higher mean and a higher dispersion.</p>
 <p>The odds of a runaway hit, a citation count at least five standard deviations above the norm
 for its class and year, are about a third to a half higher for each kind of novelty and 132%
 higher for patents novel on all three dimensions. The study does not look at the other tail,
@@ -170,7 +167,7 @@ them changed abruptly in opposite directions: in June 1994 the Texas Supreme Cou
 non-competes <em>harder</em> to enforce, and in May 1996 the Florida legislature made them
 <em>easier</em>. Conti takes 337,054 patents filed by public companies between 1990 and 2000,
 assigns each to the state where its first inventor lives, and asks what happened in Texas
-after 1994 and in Florida after 1996 relative to every other state. The mechanism is
+after 1994 and in Florida after 1996 relative to the remaining states. The mechanism is
 asymmetric leakage: a departing researcher carries away the upside of a successful project
 but none of the downside of a failed one, so weak enforcement taxes high-variance projects
 specifically.</p>
@@ -183,8 +180,7 @@ what licenses reading it as riskiness rather than productivity. By my arithmetic
 paper&#39;s coefficients and sample averages, Florida&#39;s change added about 1 percentage point to
 the share of top-cited patents and 4 to 5 points to the share never cited; Texas&#39;s took away
 about 1.5 and 3. The failure tail moved more.</p>
-<p>I wouldn&#39;t lean on it too hard. Each experiment has a single treated state; parallel trends is
-asserted in a sentence rather than plotted; &quot;failure&quot; means a <em>granted</em> patent with zero
+<p>Each experiment has a single treated state; parallel trends rests on one sentence about a visual check and a t-test, neither shown; &quot;failure&quot; means a <em>granted</em> patent with zero
 citations, so the projects a manager would actually call failures never enter the data; the
 effect fades over the following years; and the cross-sectional version — strict states against
 lax states, rather than before against after — finds nothing at all. Call it good directional
