@@ -56,7 +56,7 @@ border-left:3px solid var(--accent);border-radius:4px;padding:.35rem .9rem;margi
 .status.unchecked{border-left-color:#b7791f}
 .status p{margin:.4rem 0}
 .status strong{color:var(--fg)}
-.chk.yes{color:var(--accent)}
+.disclosure{font-family:var(--sans);font-size:.86rem;line-height:1.5;color:var(--muted)}
 .chk.no{color:#b7791f}
 
 /* inline quick-jump: hidden on desktop (rail replaces it), shown on narrow screens */
