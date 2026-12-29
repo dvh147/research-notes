@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sources - AI test scores are a poor guide to what people get done with AI</title>
+<meta name="description" content="Sources for AI test scores are a poor guide to what people get done with AI">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html">Research Notes</a>
+<nav class="site-nav"><a href="../index.html">Notes</a><a href="../about.html">About</a><a href="/">Dennis Verhoeven</a></nav>
+</header>
+<main>
+<article class="post"><a class="back" href="ai-benchmarks-real-work.html">&larr; back to the post</a>
+<h1>Literature index — AI test scores and real work</h1>
+<p class="status checked">The note was written from the full text of all 28 sources it cites, and then checked against them by a second AI agent, which had not written it. Last check: 29 December 2026.</p>
+
+<p>Every source cited in this post. Roles: <strong>seed</strong> (drew the topic), <strong>core</strong> (analyzed in depth, anchors an argument),
+<strong>supporting</strong> (cited for a specific point). Most of this evidence is recent: working papers, preprints and reports by
+organizations that build or test AI models are marked as such, because no journal has reviewed them.</p>
+<h2>Seeds</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Authors (year)</th>
+<th>Title</th>
+<th>Journal or publisher</th>
+<th>DOI / URL</th>
+<th>How used</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Patwardhan 2025</td>
+<td>Patwardhan et al. (2025)</td>
+<td>GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks</td>
+<td>OpenAI, preprint; presented at the International Conference on Learning Representations 2026</td>
+<td><a href="https://arxiv.org/abs/2510.04374">arXiv 2510.04374</a></td>
+<td>The first of two tests built from paid work, and what such a test leaves out. OpenAI sells models.</td>
+</tr>
+<tr>
+<td>Brynjolfsson 2025</td>
+<td>Brynjolfsson, Li &amp; Raymond (2025)</td>
+<td>Generative AI at Work</td>
+<td>Quarterly Journal of Economics</td>
+<td><a href="https://doi.org/10.1093/qje/qjae044">10.1093/qje/qjae044</a></td>
+<td>A gain of 15% in customer support with a model from 2020; one of the two studies behind the 27% in Acemoglu&#39;s forecast.</td>
+</tr>
+<tr>
+<td>Kwa 2025</td>
+<td>Kwa et al. (2025)</td>
+<td>Measuring AI Ability to Complete Long Software Tasks</td>
+<td>METR, preprint</td>
+<td><a href="https://arxiv.org/abs/2503.14499">arXiv 2503.14499</a></td>
+<td>Defines the length of task that a model completes half the time.</td>
+</tr>
+</tbody></table>
+<h2>Core papers (analyzed in depth)</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Authors (year)</th>
+<th>Title</th>
+<th>Journal or publisher</th>
+<th>DOI / URL</th>
+<th>How used</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Bean 2026</td>
+<td>Bean et al. (2026)</td>
+<td>Reliability of LLMs as medical assistants for the general public: a randomized preregistered study</td>
+<td>Nature Medicine</td>
+<td><a href="https://doi.org/10.1038/s41591-025-04074-y">10.1038/s41591-025-04074-y</a></td>
+<td>The same models alone and in the hands of 1,298 adults; exam scores set against results with users.</td>
+</tr>
+<tr>
+<td>Merali 2025</td>
+<td>Merali (2025)</td>
+<td>Scaling Laws for Economic Productivity: Experimental Evidence in LLM-Assisted Consulting, Data Analyst, and Management Tasks</td>
+<td>Working paper, Yale University</td>
+<td><a href="https://arxiv.org/abs/2512.21316">arXiv 2512.21316</a></td>
+<td>Thirteen models alone and with people: with a person, neither quality nor time moves significantly with computing power; the forecast of about 20%.</td>
+</tr>
+<tr>
+<td>Becker 2025</td>
+<td>Becker, Rush, Barnes &amp; Rein (2025)</td>
+<td>Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</td>
+<td>METR, preprint</td>
+<td><a href="https://arxiv.org/abs/2507.09089">arXiv 2507.09089</a></td>
+<td>Experienced programmers took 19% longer with AI and believed the opposite.</td>
+</tr>
+<tr>
+<td>Hua 2026</td>
+<td>Hua (2026)</td>
+<td>Higher-Scoring Coding Models Did Not Get More Work Done</td>
+<td>Preprint, Harvard University</td>
+<td><a href="https://arxiv.org/abs/2611.23216">arXiv 2611.23216</a></td>
+<td>A newer model withdrawn for 19 days; a measure of output with little room to rise.</td>
+</tr>
+<tr>
+<td>Mazeika 2025</td>
+<td>Mazeika et al. (2025)</td>
+<td>Remote Labor Index: Measuring AI Automation of Remote Work</td>
+<td>Center for AI Safety and Scale AI, preprint</td>
+<td><a href="https://arxiv.org/abs/2510.26787">arXiv 2510.26787</a></td>
+<td>The second test built from paid work. Scale AI sells training data and model testing.</td>
+</tr>
+<tr>
+<td>METR reviewers 2026</td>
+<td>Whitfill, Wu, Becker &amp; Rush (2026)</td>
+<td>Many SWE-bench-Passing PRs Would Not Be Merged into Main</td>
+<td>METR, research note</td>
+<td><a href="https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/">metr.org, 10 March 2026</a></td>
+<td>Project maintainers judge answers that passed an automatic check.</td>
+</tr>
+<tr>
+<td>Acemoglu 2025</td>
+<td>Acemoglu (2025)</td>
+<td>The Simple Macroeconomics of AI</td>
+<td>Economic Policy</td>
+<td><a href="https://doi.org/10.1093/epolic/eiae042">10.1093/epolic/eiae042</a></td>
+<td>The formula behind the forecasts and the 0.66%; the warning about tasks that are easy to learn.</td>
+</tr>
+<tr>
+<td>Vaccaro 2024</td>
+<td>Vaccaro, Almaatouq &amp; Malone (2024)</td>
+<td>When combinations of humans and AI are useful: A systematic review and meta-analysis</td>
+<td>Nature Human Behaviour</td>
+<td><a href="https://doi.org/10.1038/s41562-024-02024-1">10.1038/s41562-024-02024-1</a></td>
+<td>106 experiments: people with AI do better than people alone, and worse than the better of the two.</td>
+</tr>
+</tbody></table>
+<h2>Supporting papers (cited for specific points)</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Authors (year)</th>
+<th>Title</th>
+<th>Journal or publisher</th>
+<th>DOI / URL</th>
+<th>Point it supports</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Merali 2024</td>
+<td>Merali (2024)</td>
+<td>Scaling Laws for Economic Productivity: Experimental Evidence in LLM-Assisted Translation</td>
+<td>Working paper, Yale University</td>
+<td><a href="https://arxiv.org/abs/2409.02391">arXiv 2409.02391</a></td>
+<td>Counter-evidence: translators became both faster and better with stronger models.</td>
+</tr>
+<tr>
+<td>Schwarcz 2026</td>
+<td>Schwarcz, Manning, Prescott, Barry, Cleveland &amp; Rich (2026)</td>
+<td>AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice</td>
+<td>Journal of Law &amp; Empirical Analysis</td>
+<td><a href="https://doi.org/10.1177/2755323X261427048">10.1177/2755323X261427048</a></td>
+<td>Counter-evidence: newer tools raised the quality of law students&#39; work, where an older model had not.</td>
+</tr>
+<tr>
+<td>Aparicio 2026</td>
+<td>Aparicio et al. (2026)</td>
+<td>Generative AI boosts productivity across the expertise ladder</td>
+<td>Institute for Replication, Discussion Paper 349</td>
+<td><a href="https://hdl.handle.net/10419/344893">hdl.handle.net/10419/344893</a></td>
+<td>Counter-evidence: researchers did better with AI in 2025 and 2026, where teams in a 2024 trial mostly had not.</td>
+</tr>
+<tr>
+<td>DellAcqua 2026</td>
+<td>Dell&#39;Acqua et al. (2026)</td>
+<td>Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality</td>
+<td>Organization Science</td>
+<td><a href="https://doi.org/10.1287/orsc.2025.21838">10.1287/orsc.2025.21838</a></td>
+<td>With the same model, the effect on people changes sign with the task.</td>
+</tr>
+<tr>
+<td>Cui 2026</td>
+<td>Cui et al. (2026)</td>
+<td>The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers</td>
+<td>Management Science</td>
+<td><a href="https://doi.org/10.1287/mnsc.2025.00535">10.1287/mnsc.2025.00535</a></td>
+<td>Early coding assistants and 26% more finished tasks. Two authors work at Microsoft, which sells the tool.</td>
+</tr>
+<tr>
+<td>MurphyHill 2026</td>
+<td>Murphy-Hill, Butler &amp; Savelieva (2026)</td>
+<td>Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft&#39;s Early 2026 Rollout of Claude Code and GitHub Copilot CLI</td>
+<td>Microsoft, preprint</td>
+<td><a href="https://arxiv.org/abs/2607.01418">arXiv 2607.01418</a></td>
+<td>Engineers who took up coding agents had 24% more changes accepted; not a randomized comparison.</td>
+</tr>
+<tr>
+<td>Aghion 2024</td>
+<td>Aghion &amp; Bunel (2024)</td>
+<td>AI and Growth: Where Do We Stand?</td>
+<td>Working paper</td>
+<td><a href="https://www.frbsf.org/wp-content/uploads/AI-and-Growth-Aghion-Bunel.pdf">frbsf.org</a></td>
+<td>The same formula with a range of published inputs.</td>
+</tr>
+</tbody></table>
+<h2>Web sources</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Publisher and date</th>
+<th>Title</th>
+<th>URL</th>
+<th>Point it supports</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RLI leaderboard</td>
+<td>Scale AI, page of 28 December 2026</td>
+<td>Remote Labor Index leaderboard</td>
+<td><a href="https://labs.scale.com/leaderboard/rli">labs.scale.com</a></td>
+<td>The top entry on 23 December 2026.</td>
+</tr>
+<tr>
+<td>OpenAI April 2026</td>
+<td>OpenAI, 23 April 2026</td>
+<td>Introducing GPT-5.5</td>
+<td><a href="https://openai.com/index/introducing-gpt-5-5/">openai.com</a></td>
+<td>A later score on OpenAI&#39;s own test of paid work.</td>
+</tr>
+<tr>
+<td>OpenAI February 2026</td>
+<td>OpenAI, 23 February 2026</td>
+<td>Why we no longer evaluate SWE-bench Verified</td>
+<td><a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/">openai.com</a></td>
+<td>Flawed checks and answers met in training.</td>
+</tr>
+<tr>
+<td>OpenAI July 2026</td>
+<td>OpenAI, 8 July 2026</td>
+<td>Separating signal from noise in coding evaluations</td>
+<td><a href="https://openai.com/index/separating-signal-from-noise-coding-evaluations/">openai.com</a></td>
+<td>About 30% of the tasks in the newer test are broken.</td>
+</tr>
+<tr>
+<td>METR February 2026</td>
+<td>METR, 24 February 2026</td>
+<td>We are Changing our Developer Productivity Experiment Design</td>
+<td><a href="https://metr.org/blog/2026-02-24-uplift-update/">metr.org</a></td>
+<td>Later estimates, and why METR considers them weak.</td>
+</tr>
+<tr>
+<td>METR November 2026</td>
+<td>METR, 20 November 2026</td>
+<td>AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure</td>
+<td><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">metr.org</a></td>
+<td>Doubling time, ranges of uncertainty, and METR&#39;s own caveats.</td>
+</tr>
+<tr>
+<td>METR pilot 2026</td>
+<td>METR, 30 November 2026</td>
+<td>Measuring AI Uplift on a Fixed Research Task</td>
+<td><a href="https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/">metr.org</a></td>
+<td>Fourteen programmers with a newer or an older model.</td>
+</tr>
+<tr>
+<td>Makers</td>
+<td>METR, Scale AI, Center for AI Safety</td>
+<td>Pages about the organizations</td>
+<td><a href="https://metr.org/about">metr.org</a>, <a href="https://scale.com/about">scale.com</a>, <a href="https://safe.ai/about">safe.ai</a></td>
+<td>Who they are and what they sell.</td>
+</tr>
+</tbody></table>
+<p><strong>Counts:</strong> 3 seeds, 8 core papers, 7 supporting papers, 8 web sources.</p>
+</article>
+</main>
+<footer class="site">
+<p>A side project by <a href="/">Dennis Verhoeven</a> &middot; <a href="../about.html">About this project</a> &middot; Research Notes is written by an AI agent (the <code>research-blogpost</code> skill). The notes are provisional, AI-drafted from the cited papers, and not peer-reviewed &mdash; read them for inspiration, not confirmation, and follow the sources.</p>
+</footer>
+</body>
+</html>
