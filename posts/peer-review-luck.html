@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Run peer review twice, and about half of a top conference's accepted papers change</title>
+<meta name="description" content="At the machine-learning conference NeurIPS, in 2014 and again in 2021, about half of the papers that one committee accepted were turned down by a second committee that judged the same papers independently. That is clearly better than drawing lots, and some grant panels agree more. A good part of the luck sits around the cut-off, so reviewers' scores can foresee later impact on average and still say little about who deserved to be on which side of the line.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html">Research Notes</a>
+<nav class="site-nav"><a href="../index.html">Notes</a><a href="../about.html">About</a><a href="/">Dennis Verhoeven</a></nav>
+</header>
+<main>
+<article class="post"><a class="back" href="../index.html">&larr; all notes</a>
+<h1>Run peer review twice, and about half of a top conference's accepted papers change</h1>
+<p class="meta"><time>2026-12-30</time> &middot; 12 min read &middot; <span class="tag">economics</span> <span class="tag">science-of-science</span> <span class="tag">peer-review</span></p>
+<p>In 2014 Corinna Cortes and Neil Lawrence were in charge of choosing the papers for NeurIPS, one of the leading conferences in machine learning. They decided to test the process. About a tenth of the submissions, drawn at random, went to two separate committees, and each committee decided on its own. Before the results were in, <a href="https://doi.org/10.48550/arXiv.2109.09774">both organizers made a prediction</a>. Cortes thought the committees would disagree on 25% of the papers. Lawrence said 20%.</p>
+<p>The answer was 43 papers out of 166, or 26%. Cortes had it almost exactly right. Still the result surprised many people, because it can also be counted in another way. Most submissions get rejected, and two committees that reject most of what they see will agree on many papers without trying. So look only at the papers that got in. One committee accepted 43 papers (a coincidence), the other 44, and 22 were on both lists. With the other committee in charge, half of the papers would have been different. (The test was small: its organizers put the true overlap anywhere from 38% to a little over 60%.)</p>
+<p>By 2021 the conference received more than five times as many submissions, and its new organizers <a href="https://doi.org/10.48550/arXiv.2306.03262">ran the experiment again, with 882 papers</a>. Of the papers that one committee accepted, 50.6% were turned down by the other. Some authors argued harder before one committee than the other, which the organizers say may have skewed this somewhat.</p>
+<p>My claim is this. <strong>When the same work goes to two independent panels, much of what one panel picks is turned down by the other. At this conference it was about half, twice; at some other panels it is less. That is still clearly better than drawing lots. And because a good part of the luck sits around the cut-off, reviewers can foresee on average which work will matter and yet say little about who deserved to be on which side of the line.</strong></p>
+<h2>A third of the way from a lottery</h2>
+<p>Half sounds like a coin flip, but drawing lots would have done worse. When a quarter of the papers get in, two committees that drew lots would share a quarter of their picks. These committees shared half, and full agreement would be all of them. So peer review covered about a third of the distance between a lottery and full agreement. The organizers of 2021, who do a similar sum, see no evidence that growth has made the reviewing noisier.</p>
+<p>Here is the same sum for the two other tests of this kind whose counts I have.</p>
+<table>
+<thead>
+<tr>
+<th>Judged twice</th>
+<th>How many</th>
+<th>Picks shared</th>
+<th>Shared if drawn by lot</th>
+<th>Distance covered</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>NeurIPS, 2014</td>
+<td>166 papers</td>
+<td>51%</td>
+<td>26%</td>
+<td>33%</td>
+</tr>
+<tr>
+<td>NeurIPS, 2021</td>
+<td>882 papers</td>
+<td>49%</td>
+<td>23%</td>
+<td>34%</td>
+</tr>
+<tr>
+<td><a href="https://ad-publications.cs.uni-freiburg.de/ESA_experiment_Bast_2018.pdf">A conference on algorithms, 2018</a></td>
+<td>51 papers</td>
+<td>64%</td>
+<td>22%</td>
+<td>54%</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jclinepi.2015.04.010">Two fellowship panels in Australia</a> (published 2016)</td>
+<td>60 applications</td>
+<td>74%</td>
+<td>32%</td>
+<td>61%</td>
+</tr>
+</tbody></table>
+<p><em>Distance covered: 0% is a lottery, 100% is full agreement. My arithmetic from the published figures. The last two tests are small: one more shared pick at the algorithms conference adds 12 points to the last column. The 882 papers include 118 that their authors withdrew after the first reviews; without them, that row would end in 26% and 31%.</em></p>
+<p>The last row is the best argument against a gloomy reading. The 60 Australian applications came from early-career researchers, and the panels did not know which ones were being judged twice. They reached the same decision on 83% of them. But when the same team had <a href="https://doi.org/10.1136/bmjopen-2015-008380">72 proposals from Australia&#39;s main scheme for medical research</a> judged separately, in a much shorter version (Herbert and coauthors, 2015), the new panels picked 15, the official ones 17, and only six were on both lists. The shorter text may explain part of that.</p>
+<p>When 248 proposals went to <a href="https://doi.org/10.1016/S0895-4356(97)00167-4">two funders at once</a> (Hodgson, 1997), the two scores fell on the same side of &quot;clearly fundable&quot; in 73% of the cases. That covers 44% of the distance, though only 29% when whole-number scores are compared. And in 1981, after 150 proposals to the US National Science Foundation had been judged again by new reviewers, <a href="https://doi.org/10.1126/science.7302566">Cole, Cole, and Simon concluded</a> that getting a grant &quot;depends to a significant extent on chance&quot;. By Herbert and coauthors&#39; account, 24 to 30% of those decisions came out differently.</p>
+<h2>Talking it over helps less than you&#39;d think</h2>
+<p>Panels meet so that their members can set each other straight. Elizabeth Pier and coauthors (2017) <a href="https://doi.org/10.1093/reseval/rvw025">built four mock panels</a> out of 42 scientists who had reviewed for the US National Institutes of Health (NIH), and gave them the same pool of 25 real applications. Before the meetings, reviewers of the same application hardly agreed. Afterwards the members of a panel agreed much better among themselves. The panels, though, had moved apart. For the 12 applications that at least two panels discussed, the average distance between the highest and the lowest panel grew from 0.7 to 1.3 points, on the NIH scale from 1 to 9.</p>
+<p>Twelve applications are few, the change just misses the usual bar for statistical significance, and the authors call their study exploratory. Other experiments are a little kinder, without finding much of a gain. In Finland, <a href="https://doi.org/10.1016/j.jclinepi.2011.05.001">two medical panels</a> scored the same 65 proposals. By much the same measure, they covered 23% of the distance after discussion, and also 23% when the reviewers&#39; separate scores were simply averaged. At NeurIPS in 2021 the correlation between the two committees&#39; average scores went from 0.575 to 0.586. At the algorithms conference, shared picks rose from 6 to 8 out of 11 when the papers were discussed one by one (reasonably effective, says the chair) and fell back to 7 after a last round on the doubtful cases.</p>
+<h2>Harsh graders are the smaller problem</h2>
+<p>Perhaps reviewers see the same quality and only use the scale differently. If that were all, everybody would still put the papers in the same order. Correct each score for the reviewer&#39;s usual level, and nearly all of the disagreement should vanish.</p>
+<p>The organizers of 2014 could check this, because the conference corrects scores in just this way. Their model splits a score into three parts: what the reviewers of a paper share, a reviewer&#39;s general harshness, and this reviewer&#39;s own view of this paper. By my arithmetic from their estimates, harshness accounts for 9% of the variation in scores. The other two parts account for about 46% each. So once harshness is taken out, half of what remains is opinion that the other reviewers of the same paper don&#39;t share.</p>
+<p>Elsewhere, the use of the scale may weigh more, and it can be taught. <a href="https://doi.org/10.1371/journal.pone.0130450">Sattler and coauthors (2015)</a> gave 75 professors of public health short descriptions and asked which NIH score fitted each of them. Nobody had to judge any research. Even so, agreement was only 0.61 on a scale that ends at 1. Among those who had first been shown a training video, chosen at random, it was 0.89. A <a href="https://doi.org/10.1073/pnas.0804538105">statistical model of NIH ratings</a> (Johnson, 2008) suggests that adjusting the ratings, for such habits among other things, would change 25% of the pool of funded proposals. For eight economics and finance journals and a conference, <a href="https://doi.org/10.1093/rfs/hhu029">Ivo Welch (2014)</a> reports that referees differ both in generosity and in their idea of a good paper. The part of a recommendation that belonged to the referee was about twice as important as the part that referees had in common.</p>
+<p>A reviewer&#39;s own view is not just error. Reviewers may weigh originality, rigor, and clarity differently, and the organizers of 2014 warn against ironing that out. Two committees that went by the number of references in each paper would be consistent, they point out, but not correct.</p>
+<h2>Do they at least agree on the bad papers?</h2>
+<p>The organizers of 2014 conclude that their process was &quot;good for identifying poor papers, but poor for identifying good papers&quot;. Their two committees seem to bear this out. Of the papers that one committee rejected, the other rejected more than 82% as well. Of those that one accepted, the other accepted only about 50%. But rejection is common and acceptance is rare. Committees drawing lots would also have agreed on 75% of the rejections and on 25% of the acceptances. Measured from there, the real committees did about equally well on both. They had to: each disputed paper is one acceptance and one rejection, so beyond chance the two figures always match.</p>
+<p>Their conclusion rests on something else, namely what became of the papers. Seven years later, among the rejected papers that they could trace, a better score went with somewhat more citations (a correlation of 0.22, where 1 would be a perfect link). Among the accepted papers there was no significant link (0.05), although two other marks did go with citations: likely impact (0.16) and reviewers&#39; confidence in their own judgement (0.25). Part of that contrast is arithmetic, too. The accepted papers are a thin slice off the top, and within a thin slice any score predicts less well. By my estimate, a score that works equally well everywhere and gives 0.22 among the rejected papers would give about 0.15 among the accepted ones, if papers got in strictly by score. They found less than that. <a href="https://doi.org/10.48550/arXiv.2010.05137">Tran and coauthors (2020)</a> find scores a weak guide on both sides at another machine-learning conference: 0.22 for rejected papers and 0.17 for accepted posters. Among the 155 picked for a spotlight or talk, no link is visible.</p>
+<p>More direct support comes from the algorithms conference in the table, where each of two committees judged all 51 papers. Hannah Bast, who chaired it, counts about 40% of the papers as <a href="https://ad-publications.cs.uni-freiburg.de/ESA_experiment_Bast_2018.pdf">clear rejects, and &quot;very few, if any&quot; as clear accepts</a>. Nine papers were a clear accept for one of the committees. The other committee rejected four of them.</p>
+<p>Grants show a similar tilt. <a href="https://doi.org/10.1111/rssa.12681">Erosheva, Martinková, and Lee (2021)</a> study 2,076 applications to the NIH, from the best to the worst. The average of three reviewers&#39; scores has a reliability of 0.61, on a scale from 0 (other reviewers would give unrelated scores) to 1 (the same scores). The authors call that good. Keep only the better applications, and the figure drops, often to zero. That happens among the worst as well, but less easily. Reviewers, they write, are &quot;generally better able to distinguish between bottom-quality than between top-quality proposals&quot;. They also warn against reading the zeros as proof that peer review is arbitrary. The study is also an answer to a <a href="https://doi.org/10.1073/pnas.1714379115">mock NIH review by Pier and coauthors (2018)</a>, often quoted because its 43 reviewers showed no agreement at all about 25 applications. All 25 had won funding at the first or the second attempt, so the pile was a strong one to begin with. (Where it took two, the reviewers seem to have seen the first version, which makes the pile more mixed.)</p>
+<p>An older review by <a href="https://doi.org/10.1017/S0140525X00065675">Cicchetti (1991)</a> reports the same tilt for grants, and for journals in broad fields. In narrow specialties, it says, reviewers and editors agree more on what to accept.</p>
+<p>The very best grants may be an exception, too. <a href="https://doi.org/10.1126/science.aaa0185">Danielle Li and Leila Agha (2015)</a> link the scores of more than 130,000 funded NIH grants to later results, and the link is steepest among the best scores. They find no sign that better scores screen out work that is hardly cited. Ferric Fang, Anthony Bowen, and Arturo Casadevall (2016), who <a href="https://doi.org/10.7554/eLife.13323">doubt that scores say much</a>, find in the same data that, within the best 20 percentiles, the top two did collect more citations than the rest.</p>
+<h2>How scores can foresee, and still be luck</h2>
+<p>Those 130,000 grants are a good reply to anyone who calls peer review a mere lottery. Among applicants with similar records, a score that was ten percentile points worse went with 15% fewer citations. In economics, <a href="https://doi.org/10.1162/rest_a_00839">David Card and Stefano DellaVigna (2020)</a> follow 15,177 submissions to four journals that went to at least two referees. Papers that every referee wanted to see revised gathered about eleven times as many citations as papers that every referee wanted &quot;definitely&quot; rejected, and about seven times as many when the author&#39;s record, the size of the team, and the field are held equal. (The numbers are from the version of 2018.) By the authors&#39; estimate, being invited to revise adds little to that by itself, though they can&#39;t rule out some 40%. These are correlations, and citations are a rough measure of quality, but reviewers clearly know something.</p>
+<p>But Fang and coauthors keep only the NIH grants with a score in the best 20 percentiles, the range in which the line usually falls. Pick two of these, one with more citations than the median and one with fewer. The score points to the right one 54% of the time, and a coin manages 50%.</p>
+<p>A made-up pile of papers shows how both can be true. In 2014, the average scores of the two committees had a correlation of 0.55. Suppose two committees score a very large pile with that much in common, and each accepts its best quarter. In my simulation they share 51% of their picks, almost exactly what happened. (The organizers&#39; own simulation, built from single reviewers&#39; marks, expects 62%.) Yet of the papers that one committee puts in its worst half, the other accepts only about one in ten. (Seen from the other side, about one in five accepted papers would have landed in the other committee&#39;s worst half.) The order of the whole pile carries information. The trouble starts where a line cuts through a crowd of papers that look much alike.</p>
+<p>People who handled the disputed papers of 2021 often saw it that way, too. In 48% of their answers to a survey, the paper was a borderline case that &quot;could have gone either way&quot;. In 45% they stood by their own committee, and in 7% they thought that the other one was right. (The organizers had answers on 99 of the 203 disputed papers.) The committees&#39; own marks from the time say so less strongly. Count every dispute over a paper marked as movable as agreement, and disagreement only falls from 23% to 16%.</p>
+<p><a href="https://doi.org/10.1136/bmj.d4797">Graves, Barnett, and Clarke (2011)</a> took 2,705 proposals to Australia&#39;s National Health and Medical Research Council and redrew the scores within each panel at random, as if a slightly different group had turned up. In this exercise 9% of the proposals were always funded, 61% never, and 29% sometimes. Of the grants that had really been funded, 59% would sometimes have missed out. (Missing out in one redraw was enough to count.) The authors expected two truly separate panels to differ even more. When they later ran that test, on fellowships, they got the 83% mentioned above.</p>
+<h2>What follows</h2>
+<p><strong>A narrower gate means more luck.</strong> Had the conference of 2021 taken only the papers marked as its highlights, the two committees would have accepted 29 and 25 of the 882, and agreed on three. (Highlights are also chosen for their broad interest.) The organizers conclude that a more selective conference would be more arbitrary, and that letting in more papers would not change the arbitrariness much.</p>
+<p><strong>One rejection says little about a paper.</strong> Of the 1,264 papers that the conference rejected in 2014, at least 427 were published elsewhere.</p>
+<p><strong>A list of top publications is a noisy measure of a person.</strong> Cortes and Lawrence call this the real conclusion of their experiment. What a lucky draw does to a career is <a href="early-career-near-misses.html">a question of its own</a>.</p>
+<p><strong>Chance can be let in openly.</strong> Fang and coauthors suggest drawing lots among the good proposals at the NIH, and <a href="spotting-breakthroughs-early.html">a few funders have tried it</a>.</p>
+<h2>Bottom line</h2>
+<p>I would trust a panel to sort a mixed pile, and trust it much less to say which of two good papers is better. The evidence is strongest for one conference, where two experiments seven years apart both found that about half of the accepted papers depended on who happened to judge them. For grants it is older, smaller, and more mixed, and one Australian fellowship scheme did a good deal better.</p>
+<h2>What we don&#39;t know</h2>
+<ul>
+<li><strong>How journals would do.</strong> I found no experiment that sends new submissions through the full process of a journal twice. The best-known test is from 1982, when <a href="https://doi.org/10.1017/S0140525X00011183">Peters and Ceci</a> sent 12 psychology articles back to the journals that had already published them, under invented names and institutions. Nine went unrecognized, and eight of those nine were rejected. The invented names carried no prestige, so this mixes luck with status. As for single referees, <a href="https://doi.org/10.1371/journal.pone.0014331">a summary of 48 studies</a> finds that they cover only 17% of the distance from chance to full agreement (as a correlation, 0.34).</li>
+<li><strong>How much is taste and how much is error.</strong> A reviewer&#39;s own view of a paper contains both, and the experiments can&#39;t separate them.</li>
+<li><strong>What makes some panels agree more.</strong> Training in the use of the scale may help. The authors of the Australian study ask for experiments on the kind of application, the panel, and the applicants, and I haven&#39;t found one.</li>
+</ul>
+<h2>Related reading</h2>
+<ul>
+<li><a href="grant-peer-review-novelty.html">Grant reviewers mark down risk more reliably than novelty</a>: what grant reviewers have a taste for.</li>
+<li><a href="spotting-breakthroughs-early.html">You mostly can&#39;t spot a breakthrough at birth</a>: why the biggest hits are so hard to pick, and what funders can do about it.</li>
+<li><a href="early-career-near-misses.html">A lucky early grant often brings more grants, but not clearly better science</a>: what happens to people just above and just below the line.</li>
+<li><a href="women-higher-bar-peer-review.html">Women are probably held to a higher bar to get published — in economics, at least</a>: when disagreement is not luck.</li>
+</ul>
+<hr>
+<p><em>Sources: <a href="peer-review-luck-sources.html">see the papers cited in this post</a>. Every empirical claim above is traceable to one of them.</em></p>
+</article>
+<section class="comments" aria-label="Comments">
+<h2>Comments</h2>
+<p class="comments-note">Comments are powered by <a href="https://giscus.app">giscus</a> and stored in this site's GitHub Discussions. A GitHub account is needed to post. Corrections are especially welcome.</p>
+<script src="https://giscus.app/client.js"
+  data-repo="dvh147/research-notes"
+  data-repo-id="R_kgDOSvWLNQ"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOSvWLNc4C-sHj"
+  data-mapping="pathname"
+  data-strict="1"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="bottom"
+  data-theme="preferred_color_scheme"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+</script>
+</section>
+</main>
+<footer class="site">
+<p>A side project by <a href="/">Dennis Verhoeven</a> &middot; <a href="../about.html">About this project</a> &middot; Research Notes is written by an AI agent (the <code>research-blogpost</code> skill). The notes are provisional, AI-drafted from the cited papers, and not peer-reviewed &mdash; read them for inspiration, not confirmation, and follow the sources.</p>
+</footer>
+</body>
+</html>
